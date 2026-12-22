@@ -1,0 +1,1262 @@
+[
+  {
+    "nr": 1,
+    "datei": "exam13",
+    "frage": "Sie gehen mit Ihrem freilaufenden Hund spazieren. Ein Spaziergänger bleibt zögernd und verängstigt stehen. Wie verhalten Sie sich?",
+    "optionen": [
+      "Wenn es ein Ort ist, an dem man den Hund laufen lassen darf und der Hund brav ist, muss man nichts unternehmen.",
+      "Ich gehe auf die Leute zu und versichere, dass der Hund ganz lieb ist.",
+      "Ich rufe meinen Hund zu mir und erkläre ihm, dass die Leute Angst vor ihm haben.",
+      "Ich leine meinen Hund sofort an, denn andere Menschen sollen sich durch meinen Hund nicht bedroht fühlen."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 2,
+    "datei": "exam13",
+    "frage": "Gibt es Nachteile, wenn man mehr als einen Hund hält?",
+    "optionen": [
+      "Ja, man muss doppelt so oft spazieren gehen.",
+      "Ja, man muss zwei Sachkundeprüfungen ablegen.",
+      "Ja, man muss doppelte Kosten für Futter, Tierarzt, Hundesteuer, Versicherung, Ausstattung usw. tragen.",
+      "Ja, die Hunde streiten sich oft ums Futter."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 3,
+    "datei": "exam13",
+    "frage": "Gibt es in Deutschland gesetzliche Vorschriften für die Zwingerhaltung bei Hunden?",
+    "optionen": [
+      "Ja, in einigen Bundesländer ist die Zwingerhaltung erlaubt, in anderen ist sie verboten.",
+      "Nein, besondere Vorschriften für die Zwingerhaltung gibt es nicht.",
+      "Ja, diese stehen in der Tierschutzhundeverordnung.",
+      "Nein, die Zwingerhaltung ist in Deutschland laut Tierschutzgesetz generell verboten."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 4,
+    "datei": "exam13",
+    "frage": "Was sollte man beachten, wenn man mit seiner läufigen Hündin spazieren geht?",
+    "optionen": [
+      "Bei der ersten Läufigkeit kann noch nichts passieren, die Hündin kann noch nicht tragend werden.",
+      "Man muss die Hündin nur während der Blutungsphase von Rüden getrennt halten.",
+      "Manche Hündinnen reagieren während der Läufigkeit anderen Hündinnen gegenüber aggressiver als sonst.",
+      "Mit läufigen Hündinnen sollte man nicht spazieren gehen."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 5,
+    "datei": "exam13",
+    "frage": "Was kann passieren, wenn man einen Hund als Erziehungsmaßnahme häufig und hart bestraft?",
+    "optionen": [
+      "Er wird die Übung schnell und zuverlässig ausführen, denn so lernt er, dass er brav sein muss.",
+      "Strafe ist besser als Leckerlies zu geben, denn sonst wird der Hund verweichlicht.",
+      "Es passiert nichts Schlimmes, denn Hunde verhalten sich untereinander auch rigoros.",
+      "Er könnte unter Umständen aggressiv reagieren, weil er sich bedroht fühlt."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 6,
+    "datei": "exam13",
+    "frage": "Welche der folgenden Aussagen trifft zu?",
+    "optionen": [
+      "Hunde lernen ihr Leben lang.",
+      "Hunde lernen nur bis zu ihrem 8. Lebensmonat.",
+      "Welpen können noch nichts lernen.",
+      "Mit älteren Hunden braucht man nicht mehr zu arbeiten, da die Lernfähigkeit mit dem Verstreichen des 7. Lebensjahres verloren geht."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 7,
+    "datei": "exam13",
+    "frage": "Der „Nackengriff“ mit Schütteln des Hundes im Genick ...",
+    "optionen": [
+      "...ist artgerecht.",
+      "...ist eine völlig ungeeignete \"Strafmaßnahme\".",
+      "...empfindet ein Hund als Spiel.",
+      "...ist als \"Strafmaßnahme\" sinnvoll."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 8,
+    "datei": "exam13",
+    "frage": "Welche der folgenden Möglichkeiten sind die wichtigsten Dinge im Umgang mit dem Hund?",
+    "optionen": [
+      "Geduld, Lob und Konsequenz.",
+      "Härte.",
+      "Laute und kurze Kommandos.",
+      "Gleichberechtigung."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 9,
+    "datei": "exam13",
+    "frage": "Welcher der folgenden Strafmaßnahmen ist sinnvoll?",
+    "optionen": [
+      "Drehen auf den Rücken und gleichzeitiges Festhalten im Halsbereich.",
+      "Schütteln am Nackenfell.",
+      "Nichtbeachten des Hundes.",
+      "Harter Leinenruck."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 10,
+    "datei": "exam13",
+    "frage": "Wie gehen Sie vor, wenn ihr Welpe in Ihrer Abwesenheit in den Flur uriniert hat?",
+    "optionen": [
+      "Sie schimpfen ihn aus.",
+      "Sie stupsen ihn mit der Nase in das Bächlein.",
+      "Sie ignorieren den Vorfall und gehen mit dem Welpen nach draußen.",
+      "Sie schütteln den Welpen im Nackenfell und entfernen den Urin gründlich, damit er da nicht mehr hinmacht."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 11,
+    "datei": "exam13",
+    "frage": "Worauf sollten Sie achten, wenn Sie einen Welpenspielkurs besuchen?",
+    "optionen": [
+      "Es wird nicht nur gespielt, es werden auch Bindungs- und erste Erziehungsübungen gemacht.",
+      "Die Spielgruppen werden nach Rassen getrennt, damit nichts passiert.",
+      "Es gibt keine Begrenzung der Teilnehmerzahl.",
+      "Die Gruppen sind möglichst groß (mind. 20 Welpen), damit die Hunde eine möglichst große Auswahl an Spielpartnern haben."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 12,
+    "datei": "exam13",
+    "frage": "Welche Gesten sind Anzeichen von Aggression ohne Zeichen von Angst oder Stress?",
+    "optionen": [
+      "Der Hund macht sich klein und versucht zu fliehen.",
+      "Er hechelt und hat dabei den Schwanz eingeklemmt und die Ohren nach hinten gelegt.",
+      "Er gähnt und leckt sich häufig über die Nase.",
+      "Er hat die Ohren nach vorne gestellt und zieht die Lefzen hoch."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 13,
+    "datei": "exam13",
+    "frage": "Was sind häufige Ursachen für die Entstehung eines Angstproblems?",
+    "optionen": [
+      "Schlechte Erfahrungen, besonders, wenn sie in der Welpenzeit stattgefunden haben.",
+      "Eine stabile Bindung zwischen Hund und Besitzer.",
+      "Ein Leben in einer Familie mit 2 Kindern.",
+      "Regelmäßiges Training in einer guten Hundeschule mit dem Ziel des Ablegens des Hundeführerscheines."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 14,
+    "datei": "exam13",
+    "frage": "Was passiert, wenn man versucht, einen Hund, der gerade Angst hat, mit Worten und durch Streicheln zu beruhigen?",
+    "optionen": [
+      "Der Hund wird sich beruhigen und seine Angst verlieren.",
+      "Der Hund wird darin bestätigt, dass es richtig ist, Angst zu haben.",
+      "Der Hund wird von dem Moment an perfekt gehorchen, weil er sich so verstanden fühlt.",
+      "Der Hund könnte aggressiv reagieren."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 15,
+    "datei": "exam13",
+    "frage": "Ihr Hund schüttelt seit Tagen ständig den Kopf. Was sollten Sie tun?",
+    "optionen": [
+      "Der Hund hat Schmutz in den Ohren, Sie sprühen ihm mit reichlich Seifenlösung die Ohren aus.",
+      "Der Hund könnte eine Ohrenentzündung haben, Sie konsultieren Ihren Tierarzt.",
+      "Der Hund ist mit etwas unzufrieden und tut so seinen Unwillen kund. Sie überprüfen, ob er genug Futter bekommt.",
+      "Kopfschütteln gehört zum Spielaufforderungsverhalten, Sie spielen mehr mit ihm."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 16,
+    "datei": "exam13",
+    "frage": "Wann sollte ein erwachsener Hund entwurmt werden?",
+    "optionen": [
+      "Durch eine regelmäßige Entwurmung werden eventuell vorhandene Würmer abgetötet.",
+      "Wenn der Hund abnimmt, hat er bestimmt Würmer und muss vier Wochen lang wöchentlich entwurmt werden.",
+      "Wenn er aus dem After blutet.",
+      "Ein erwachsener Hund muss gar nicht mehr entwurmt werden."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 17,
+    "datei": "exam13",
+    "frage": "Ist es ratsam, wenn man einen Hund übernimmt, mit dem Hund zum Tierarzt gehen, auch wenn der Hund einen gesunden Eindruck macht?",
+    "optionen": [
+      "Ja, z.B. damit der Tierarzt anhand des Impfpasses überprüfen kann, ob der Hund ausreichend geimpft ist.",
+      "Ja, denn der Hund braucht eine Futterumstellung und dafür ist eine fachmännische Beratung notwendig.",
+      "Nein, das ist nicht notwendig, wenn man den Hund bei einem Züchter kauft.",
+      "Nein, das ist viel zu viel Stress für das Tier."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 18,
+    "datei": "exam13",
+    "frage": "Warum sollten Hunde keine Geflügelknochen fressen?",
+    "optionen": [
+      "Hunde sollten generell keine Anteile von Geflügel bekommen.",
+      "Die Knochen splittern leicht und verursachen unter Umständen Verletzungen im Verdauungsapparat.",
+      "Hunde bekommen davon Mundgeruch.",
+      "Geflügelknochen enthalten Stoffe, die für Hunde giftig sein können."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 19,
+    "datei": "exam13",
+    "frage": "Was ist wichtig bei der Trinkwasserversorgung des Hundes?",
+    "optionen": [
+      "Wasser sollte in ausreichender Menge jederzeit zur Verfügung stehen.",
+      "Es empfiehlt sich zur Vorbeugung von Infektionen das Trinkwasser abzukochen.",
+      "Wenn Hunde zu dünn sind, sollten sie mindestens drei Mal wöchentlich Milch bekommen.",
+      "Zur Verhütung von Diabetes und Nierenerkrankungen darf Wasser nur zu den Fütterungszeiten und nur in begrenzter Menge angeboten werden."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 20,
+    "datei": "exam13",
+    "frage": "Unter welchen Umständen sollte man davon absehen, sich einen Hund anzuschaffen?",
+    "optionen": [
+      "Bei Berufstätigkeit, wenn der Hund drei Stunden täglich allein sein müsste.",
+      "Wenn absehbar ist, dass sich Berufs- oder Lebenssituation ändern werden und nicht sicher ist, ob Hundehaltung dann noch möglich ist.",
+      "Wenn man keinen Garten hat.",
+      "Wenn man kein Auto hat."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 21,
+    "datei": "exam13",
+    "frage": "Die zuständige Behörde kann einen Hund als gefährlich einstufen, wenn ...",
+    "optionen": [
+      "er ständig sehr stark an der Leine zieht.",
+      "er eine fremde Hündin ohne Erlaubnis des Besitzers gedeckt hat.",
+      "er ständig bellt.",
+      "er über das natürliche Maß hinausgehende Aggressivität zeigt."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 22,
+    "datei": "exam13",
+    "frage": "Ist es in Deutschland erlaubt, Hunde einzuschläfern?",
+    "optionen": [
+      "Nein, das ist in jedem Fall illegal.",
+      "Ja, aber nur wenn erhebliche Leiden und Schmerzen zu vermuten sind und keine Möglichkeit der Behandlung besteht.",
+      "Ja, da Tiere als Sachwerte zählen, ist das ohne Einschränkung möglich.",
+      "Ja, wenn der Besitzer das Tier nicht mehr halten kann, zum Beispiel wegen eines Umzugs oder einer Allergie und die Tötung tierschutzgerecht erfolgt."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 23,
+    "datei": "exam13",
+    "frage": "Welches Hilfsmittel in der Hundeerziehung ist tierschutzrechtlich bedenklich?",
+    "optionen": [
+      "Eine Flexi-Leine.",
+      "Ein Hundehalfter.",
+      "Ein Elektroreizgerät (Teletakt).",
+      "Ein breites Lederhalsband."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 24,
+    "datei": "exam13",
+    "frage": "Muss ein Hund in Niedersachsen gekennzeichnet werden?",
+    "optionen": [
+      "Niemand kann vorschreiben, dass ich meinen Hund kennzeichnen muss.",
+      "Ja, ein Hund der älter als 6 Monate ist, muss durch ein elektronisches Kennzeichen mit einer Kennnummer gekennzeichnet werden.",
+      "Nein, es ist ausreichend, wenn der Hund seine Steuermarke trägt.",
+      "Ja, ein Hund der älter als 6 Monate ist, muss durch ein elektronisches Kennzeichen mit einer Kennnummer oder eine Tätowierung gekennzeichnet werden."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 25,
+    "datei": "exam13",
+    "frage": "Mit welchem Hund muss ein Wesenstest abgelegt werden?",
+    "optionen": [
+      "Ein Wesenstest ist vorzulegen, um einen Hund der sogenannten „Kampfhundrassen“ halten zu dürfen.",
+      "Ein Wesenstest ist vorzulegen, um einen „großen“ Hund (über 40 cm Schulterhöhe bzw. über 20 kg Körpergewicht) halten zu dürfen.",
+      "Ein Wesenstest ist vorzulegen mit jedem Hund, der einen Menschen gebissen hat.",
+      "Ein Wesenstest ist vorzulegen, um einen von der Behörde für „gefährlich“ erklärten Hund halten zu dürfen."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 26,
+    "datei": "exam13",
+    "frage": "Was folgt, wenn ein Hund einen Menschen gebissen hat und dies angezeigt wurde?",
+    "optionen": [
+      "Der Hund wird von der zuständigen Behörde überprüft und es werden voraussichtlich Maßnahmen angeordnet.",
+      "Der Hund wird dem Halter fortgenommen und voraussichtlich eingeschläfert.",
+      "Der Hundehalter muss die Sachkundeprüfung wiederholen.",
+      "Die Behörde prüft, ob eine anderweitige Unterbringung des Hundes sinnvoll wäre."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 27,
+    "datei": "exam13",
+    "frage": "Welche Hunde bezeichnet man als Mischlinge?",
+    "optionen": [
+      "Nachkommen von Eltern der gleichen Rasse, die aber keine Zuchtpapiere haben.",
+      "Nachkommen von Eltern unterschiedlicher Rassen, bzw. die keiner Rasse angehören.",
+      "Nachkommen von Eltern gleicher Rasse, die aber aus verschiedenen Ländern stammen.",
+      "Nachkommen von einem großen Rüden und einer kleinen Hündin gleicher Rasse."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 28,
+    "datei": "exam13",
+    "frage": "Welche Dinge sprechen gegen den Erwerb eines Welpen aus dieser Quelle?",
+    "optionen": [
+      "Die Welpen sind ängstlich, bellen und verstecken sich.",
+      "Die Hunde haben keine Papiere.",
+      "Die Hunde sind schmutzig, weil sie im Dreck spielen.",
+      "Die Welpen springen einen Menschen an."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 29,
+    "datei": "exam13",
+    "frage": "Worüber informiert Sie die Ahnentafel eines Hundes?",
+    "optionen": [
+      "Über seine Abstammung.",
+      "Über seine Zuchttauglichkeit.",
+      "Über seine Charaktereigenschaften.",
+      "Über seinen Formwert."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 30,
+    "datei": "exam13",
+    "frage": "Der eigene Hund ist plötzlich in eine Rauferei verwickelt. Wie sollte man reagieren?",
+    "optionen": [
+      "Man sollte die raufenden Hunde solange möglichst laut anschreien, bis sie aufhören sich zu raufen.",
+      "Man sollte sich gar nicht einmischen. Beide Besitzer sollten sich kommentarlos und möglichst zügig in entgegengesetzter Richtung von den Hunden entfernen.",
+      "Beherzt eingreifen, es besteht keine Verletzungsgefahr für den Menschen, da die Hunde genau unterscheiden können, wen sie beißen.",
+      "Man sollte den Hund, der angegriffen worden ist, hinterher trösten und den anderen streng zurechtweisen und bestrafen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 31,
+    "datei": "exam13",
+    "frage": "Sie haben sich einen Hund aus dem Tierheim geholt. Ihnen wurde gesagt, dass das Tier keine Kinder mag. Wie verhalten Sie sich mit dem Hund, wenn Ihnen Kinder entgegen gerannt kommen?",
+    "optionen": [
+      "Sie machen den Hund auf die Kinder aufmerksam und erklären ihm, dass sie ihm nichts tun werden.",
+      "Sie nehmen den Hund an die Leine und sichern ihn so, dass er die Kinder nicht anspringen oder anderweitig kontaktieren kann.",
+      "Sie belehren die Kinder, dass sie um Hunde lieber einen weiten Bogen zu machen haben.",
+      "Sie machen den Hund auf die Kinder aufmerksam und schimpfen ihn kräftig aus, damit er lernt, dass Kinder nicht bedroht werden dürfen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 32,
+    "datei": "exam13",
+    "frage": "Darf man zulassen, dass ein fremdes Kind den eigenen Hund streichelt?",
+    "optionen": [
+      "Ja, wenn das Kind vorher fragt, der Hund \"kinderlieb\" ist und die Situation passt.",
+      "Ja, wenn der Hund freundlich mit Kindern ist, lässt man Kind und Hund spielen, solange sie mögen.",
+      "Ja, denn auf diese Weise lernen Kinder den Umgang mit Hunden. Der Hund sollte festgehalten werden, damit das Kind beliebig lange Zeit den Hund streicheln und liebkosen kann.",
+      "Nein, Kontakte zwischen Kindern und Hunden sollen grundsätzlich verhindert werden, da jeder Hund beißen kann und deshalb eine Gefahr darstellt."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 33,
+    "datei": "exam13",
+    "frage": "Sie entdecken den leer geräumten Küchenmülleimer und sind wirklich sauer. Haben Hunde ein schlechtes Gewissen?",
+    "optionen": [
+      "Das kommt auf die Erziehung des Hundes an.",
+      "Nein, sie reagieren auf die Körpersprache ihres aufgebrachten Menschen.",
+      "Ja, denn Hunde können zwischen Gut und Böse unterscheiden.",
+      "Das kommt ganz auf die Hunderasse an."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 34,
+    "datei": "exam13",
+    "frage": "Ein Hund springt einen Passanten an. Ist dieses Verhalten immer als Aggression zu deuten?",
+    "optionen": [
+      "Nein, das Verhalten kommt vom wölfischen Futterbetteln der Welpen gegenüber den anderen Rudelmitgliedern.",
+      "Es kommt auf die jeweilige Motivation des Hundes und auf die Situation an.",
+      "Nein, das ist kein aggressives Verhalten, denn nur dominante Hunde tun das.",
+      "Nein, aggressives Verhalten sieht anders aus. Nur unerzogene Hunde tun das."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 35,
+    "datei": "exam13",
+    "frage": "Achten Hunde auf die Körpersprache von Menschen?",
+    "optionen": [
+      "Ja, Hunde achten sehr auf die Körpersprache von Menschen.",
+      "Nur wenn man es ihnen beigebracht hat.",
+      "Nein, wie sich Menschen verhalten, ist Hunden egal.",
+      "Nein, Hunde achten nur auf die Worte von Menschen."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 1,
+    "datei": "exam14",
+    "frage": "Gibt es in Deutschland gesetzliche Vorschriften für die Zwingerhaltung bei Hunden?",
+    "optionen": [
+      "Ja, in einigen Bundesländer ist die Zwingerhaltung erlaubt, in anderen ist sie verboten.",
+      "Nein, besondere Vorschriften für die Zwingerhaltung gibt es nicht.",
+      "Ja, diese stehen in der Tierschutzhundeverordnung.",
+      "Nein, die Zwingerhaltung ist in Deutschland laut Tierschutzgesetz generell verboten."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 2,
+    "datei": "exam14",
+    "frage": "Welche Punkte sind bei der Welpenerziehung wichtig?",
+    "optionen": [
+      "Mit der Erziehung sollte man grundsätzlich nicht in Welpentagen, sondern frühestens mit einem halben Jahr anfangen.",
+      "Welpen können sich immer nur kurz konzentrieren.",
+      "Einen Welpen kann man ruhig grob körperlich bestrafen, denn sonst wird er nie stubenrein.",
+      "Am besten ist es, wenn der Welpe mit einem erwachsenen Hund zusammen leben kann, denn dann übernimmt dieser die Erziehung."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 3,
+    "datei": "exam14",
+    "frage": "Ein Hund wird im Welpenalter schon mit den unterschiedlichsten Situationen konfrontiert. Welche Auswirkungen sind zu erwarten?",
+    "optionen": [
+      "Hunde, die als Welpen in positiver Weise ausreichend viele Reizsituationen erleben konnten, sind später selbstsicherer.",
+      "Eine „Überstimulation“ durch zu viele oder negative Reize ist unwahrscheinlich.",
+      "Ausreichende Erfahrungen im Welpenalter sind für eine optimale Entwicklung des Gehirns nicht erforderlich.",
+      "Wenn Hunde schon als Welpe viel kennen lernen, werden sie nervös und sind später schwer zu halten."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 4,
+    "datei": "exam14",
+    "frage": "Was ist geeignet, um die Sozialverträglichkeit des jungen Hundes zu fördern?",
+    "optionen": [
+      "Es sollten ihm schon im Welpenalter viele soziale Reize angeboten werden.",
+      "Der Kontakt mit fremden Welpen sollte vermieden werden.",
+      "Die Trennung von Mutter und Wurfgeschwistern sollte möglichst früh erfolgen.",
+      "Er sollte von erwachsenen Hunden ferngehalten werden, damit er nicht unterdrückt wird."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 5,
+    "datei": "exam14",
+    "frage": "Wie kann man vermeiden, dass der Hund durch Strafen das Vertrauen in seinen Besitzer verliert?",
+    "optionen": [
+      "Durch Strafen verliert der Hund immer das Vertrauen in seinen Besitzer, daher sollte ganz darauf verzichtet werden.",
+      "Mit einer indirekten Strafe, wie mit der Wasserpistole zu spritzen. Dabei darf der Hund nicht bemerken, woher die Strafe kommt.",
+      "Mit einer indirekten Strafe, wie mit der Wasserpistole zu spritzen. Dabei sollte man gleichzeitig schimpfen, sonst versteht der Hund nicht, woher das Wasser kam.",
+      "Durch Schütteln am Nackenfell und gleichzeitigem Schimpfen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 6,
+    "datei": "exam14",
+    "frage": "Wie lernt ein Hund am besten, alleine zu Hause zu bleiben?",
+    "optionen": [
+      "Er sollte im gesamten ersten Jahr niemals alleine zu Hause gelassen werden. Später bereitet es dem Hund keine Probleme mehr.",
+      "Im Idealfall beginnt man mit dem Training für das Alleine-Bleiben schrittweise schon im Welpenalter.",
+      "Hunde sollten immer mit dem Besitzer zusammen sein und niemals alleine gelassen werden.",
+      "Hunde müssen das Alleine-Bleiben nicht lernen, sie können das von Anfang an."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 7,
+    "datei": "exam14",
+    "frage": "Welche Aussage trifft auf Einzel- oder Gruppenstunden einer guten Hundeschule zu?",
+    "optionen": [
+      "Die Gruppengröße umfasst mindestens 12 Hunde, ihre Halter und einen Trainer.",
+      "Der Trainer wirkt entspannt und souverän.",
+      "In einer Übungsstunde wird immer nur ein Kommando geübt und es wird immer nur an einem bestimmten Ort trainiert.",
+      "Es wird ausschließlich mit einer Rasse trainiert, z.B. Mops."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 8,
+    "datei": "exam14",
+    "frage": "Ihr Hund bellt und winselt häufig während Ihrer Abwesenheit in der Wohnung. Die Nachbarn beschweren sich bei Ihnen. Wie reagieren Sie?",
+    "optionen": [
+      "Wenn der Vermieter die Hundhaltung gestattet hat, brauchen Sie nichts zu tun.",
+      "Sie versuchen das Problem mit professionellem Verhaltenstraining zu lösen.",
+      "Sie bestrafen den Hund, wenn Sie das nächste Mal nach Hause kommen.",
+      "Sie binden dem Tier einen engen Maulkorb um, um schnell einen Erfolg zu erzielen. Am Wochenende nehmen Sie sich dann Zeit für Ihren Hund."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 9,
+    "datei": "exam14",
+    "frage": "Welche Verhaltensweisen des Besitzers können bei einem Hund aggressives Verhalten auslösen?",
+    "optionen": [
+      "Er ruft den Hund zurück, der gerade zu einem Spielkumpel rennen möchte.",
+      "Er belohnt das sofortige Kommen mit einem Leckerchen.",
+      "Er ignoriert den Hund, wenn dieser mit einem Ball ankommt und spielen möchte.",
+      "Er putzt dem Hund die Pfoten ab."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 10,
+    "datei": "exam14",
+    "frage": "Was ist zu tun, wenn ein Hund, der immer lieb und friedlich war, ganz plötzlich aggressives Verhalten zeigt?",
+    "optionen": [
+      "Der Hund sollte einem Tierarzt vorgestellt werden, denn er könnte Schmerzen oder eine andere Erkrankung haben.",
+      "Man sollte ihn sofort eindrücklich bestrafen, denn so etwas darf man nicht durchgehen lassen.",
+      "Gar nichts. Aggressives Verhalten ist ein normales Hundeverhalten.",
+      "Man sollte die Fütterung umstellen und mehr Kohlenhydrate füttern."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 11,
+    "datei": "exam14",
+    "frage": "Dicht neben Ihrem Fahrrad ist ein sichtlich verängstigter Hund angeleint. Wie verhalten Sie sich?",
+    "optionen": [
+      "Ich nähere mich dem Hund, um ihn an einem besser geeigneten Ort anzuleinen.",
+      "Ich schiebe den Hund sanft zur Seite, um an mein Fahrrad zu gelangen.",
+      "Ich warte auf die Rückkehr des Halters, damit er seinen Hund ableinen kann.",
+      "Ich erkläre dem Hund, dass er keine Angst zu haben braucht."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 12,
+    "datei": "exam14",
+    "frage": "Sie bemerken im Fell Ihres Hundes kleine, schwarze Krümel und haben auch schon schmale, dunkle, ca. 2mm lange Lebewesen auf ihm laufen sehen. Was bedeutet das?",
+    "optionen": [
+      "Es besteht der Verdacht eines Flohbefalls.",
+      "Diese kleinen Tiere sind meist Grasfliegen, die kein gesundheitliches Problem für den Hund darstellen.",
+      "Der Hund hat sich sicher im Unrat gewälzt; baden Sie ihn mit Shampoo.",
+      "Man sollte den Hund scheren, denn das ist Läusebefall."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 13,
+    "datei": "exam14",
+    "frage": "Ist es ratsam, wenn man einen Hund übernimmt, mit dem Hund zum Tierarzt gehen, auch wenn der Hund einen gesunden Eindruck macht?",
+    "optionen": [
+      "Ja, z.B. damit der Tierarzt anhand des Impfpasses überprüfen kann, ob der Hund ausreichend geimpft ist.",
+      "Ja, denn der Hund braucht eine Futterumstellung und dafür ist eine fachmännische Beratung notwendig.",
+      "Nein, das ist nicht notwendig, wenn man den Hund bei einem Züchter kauft.",
+      "Nein, das ist viel zu viel Stress für das Tier."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 14,
+    "datei": "exam14",
+    "frage": "Welcher der folgenden Punkte muss für eine tiergerechte Haltung des Hundes mindestens erfüllt sein?",
+    "optionen": [
+      "Einmal am Tag 10 Minuten Kontakt zu Sozialpartnern (Hunde und/oder Menschen).",
+      "Alle zwei Tage ausreichend lange Spaziergänge.",
+      "Der Hund muss täglich ausreichend geistig und körperlich gefordert werden.",
+      "Jederzeit freier Zugang zu Futter."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 15,
+    "datei": "exam14",
+    "frage": "Welche Vorsorgemaßnahmen sollten zur Gesunderhaltung des Hundes getroffen werden?",
+    "optionen": [
+      "Den Hund beim Tierarzt untersuchen lassen und bei Bedarf entwurmen.",
+      "Den Hund jede Woche einmal mit Flohshampoo waschen.",
+      "Darauf achten, dass der Hund immer einen gefüllten Fressnapf hat.",
+      "Nur das teuerste Futter kaufen."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 16,
+    "datei": "exam14",
+    "frage": "Wie lange muss ein Hund täglich spazieren geführt werden?",
+    "optionen": [
+      "Höchstens 1 Stunde.",
+      "Mindestens 3 Stunden.",
+      "Der Hund wird zur Probe an einem Tag solange bewegt, bis er völlig erschöpft ist. Von der dazu gebrauchten Zeit zieht man 30 Minuten ab. Dies ist die einzuhaltende Spaziergehzeit.",
+      "Das ist abhängig von Alter, Rasse, Kondition und Gesundheitszustand des Tieres."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 17,
+    "datei": "exam14",
+    "frage": "Wann sind Hunde besonders empfänglich für soziale Eindrücke und Umweltreize?",
+    "optionen": [
+      "ca. 3. bis 14. Lebenswoche.",
+      "ca. 1. bis 3. Lebenswoche.",
+      "Während der Läufigkeit der Hündin.",
+      "Hunde sind immer gleich empfänglich für soziale Eindrücke."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 18,
+    "datei": "exam14",
+    "frage": "Ihre 12-jährige Hündin verliert seit einiger Zeit nachts in der Wohnung Urin. Wie verhalten sie sich?",
+    "optionen": [
+      "Ich stupse sie mit der Nase in den Bach, wie ich es machte, als sie Welpe war.",
+      "Ich gebe ihr abends kein Wasser mehr.",
+      "Ich lasse meine Hündin von einem Tierarzt untersuchen.",
+      "Ich schimpfe sie aus."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 19,
+    "datei": "exam14",
+    "frage": "Wie sollte ein Hundehalter vorbeugen, um im Falle eines durch seinen Hund verursachten Schadens rechtlich abgesichert zu sein?",
+    "optionen": [
+      "Indem er einen guten Rechtsanwalt nach dem Vorfall aufsucht.",
+      "Indem er eine Haftpflichtversicherung abschließt.",
+      "Indem er seinen Hund gut erzieht.",
+      "Indem er der zuständigen Gemeinde den Erwerb des Tieres anzeigt."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 20,
+    "datei": "exam14",
+    "frage": "Welche Vorgaben für die Sachkunde der Hundehalter treffen zu?",
+    "optionen": [
+      "Die theoretische Sachkundeprüfung muss abgelegt werden, wenn der Hund durch Beißunfälle auffällig geworden ist.",
+      "Jeder, der bereits einen Hund hatte, ist sachkundig.",
+      "Die theoretische Sachkundeprüfung ist nach Aufnahme der Hundehaltung abzulegen.",
+      "Mit einem „gefährlichen“ Hund muss die praktische Prüfung erneut abgelegt werden."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 21,
+    "datei": "exam14",
+    "frage": "Darf ein Hund ohne Aufsicht in einem Fahrzeug verbleiben?",
+    "optionen": [
+      "Nein, das ist laut Tierschutz-Hundeverordnung nicht erlaubt.",
+      "Ja, wenn der Hund das gewohnt ist, stellt das kein Problem dar.",
+      "Ja, aber nicht länger als eine Stunde.",
+      "Ja, aber nur, wenn die Betreuungsperson für ausreichende Frischluft und angemessene Lufttemperaturen sorgt."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 22,
+    "datei": "exam14",
+    "frage": "Darf man seinen Hund neben dem PKW herlaufen lassen?",
+    "optionen": [
+      "Nein, das ist laut Tierschutzgesetz verboten.",
+      "Nein, das ist laut Straßenverkehrsordnung verboten.",
+      "Ja, wenn der Hund langsam daran gewöhnt wird.",
+      "Ja, aber nur auf Feldwegen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 23,
+    "datei": "exam14",
+    "frage": "Darf ich meinen Hund im Auto zurücklassen?",
+    "optionen": [
+      "Ja, grundsätzlich darf ich das immer.",
+      "Ja, für kurze Zeit, wenn es nicht zu warm oder zu kalt ist.",
+      "Ja, aber dann nur im Kofferraum.",
+      "Grundsätzlich darf ich das gar nicht."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 24,
+    "datei": "exam14",
+    "frage": "Welche Hunde bezeichnet man als Mischlinge?",
+    "optionen": [
+      "Nachkommen von Eltern der gleichen Rasse, die aber keine Zuchtpapiere haben.",
+      "Nachkommen von Eltern unterschiedlicher Rassen, bzw. die keiner Rasse angehören.",
+      "Nachkommen von Eltern gleicher Rasse, die aber aus verschiedenen Ländern stammen.",
+      "Nachkommen von einem großen Rüden und einer kleinen Hündin gleicher Rasse."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 25,
+    "datei": "exam14",
+    "frage": "Sind alle Hunde gleich oder gibt es rassetypische Eigenschaften?",
+    "optionen": [
+      "Alle Hunde sind gleich.",
+      "Je nach Rasse weisen die Hunde unterschiedliche Veranlagungen auf.",
+      "Verschiedene Rassen unterscheiden sich nur durch ihr äußeres Erscheinungsbild.",
+      "Rassetypische Eigenschaften gibt es nicht, aber anhand der Größe kann man eine Einteilung in „kinderfreundlich“, „gefährlich“, „leicht zu erziehen“ etc. treffen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 26,
+    "datei": "exam14",
+    "frage": "Gibt es besonders aggressive Hunderassen?",
+    "optionen": [
+      "Große Hunderassen sind aggressiver als kleine Rassen.",
+      "Rassehunde sind nicht aggressiv, das sind nur Mischlinge.",
+      "Jagdhunde oder Staffordshire Bullterrier.",
+      "Es gibt innerhalb jeder Rasse mehr oder weniger aggressive Hunde."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 27,
+    "datei": "exam14",
+    "frage": "Was sind typische Symptome einer Scheinträchtigkeit?",
+    "optionen": [
+      "Vermehrtes Hungergefühl.",
+      "Die Hündinnen schlafen den ganzen Tag.",
+      "Spielzeug umhertragen und behüten.",
+      "Vermehrter Durst."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 28,
+    "datei": "exam14",
+    "frage": "Die Brut- und Setzzeit beschreibt den Zeitraum vom …",
+    "optionen": [
+      "1. April bis zum 15. Juli.",
+      "1. April bis zum 1. Juli.",
+      "15. April bis zum 1. August.",
+      "1. März bis zum 15. Juli."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 29,
+    "datei": "exam14",
+    "frage": "Sie erklären Ihrem Kind, was es tun soll, wenn auf dem Spielplatz ein freilaufender Hund angerannt kommt. Was ist richtig?",
+    "optionen": [
+      "Ruhig stehen bleiben und nach unten schauen.",
+      "Weglaufen und auf ein Klettergerüst flüchten.",
+      "Schnell ein Spielzeug nehmen und den Hund zum Spielen auffordern.",
+      "Laut schreien, damit der Hund wieder wegläuft."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 30,
+    "datei": "exam14",
+    "frage": "Darf man zulassen, dass ein fremdes Kind den eigenen Hund streichelt?",
+    "optionen": [
+      "Ja, wenn das Kind vorher fragt, der Hund \"kinderlieb\" ist und die Situation passt.",
+      "Ja, wenn der Hund freundlich mit Kindern ist, lässt man Kind und Hund spielen, solange sie mögen.",
+      "Ja, denn auf diese Weise lernen Kinder den Umgang mit Hunden. Der Hund sollte festgehalten werden, damit das Kind beliebig lange Zeit den Hund streicheln und liebkosen kann.",
+      "Nein, Kontakte zwischen Kindern und Hunden sollen grundsätzlich verhindert werden, da jeder Hund beißen kann und deshalb eine Gefahr darstellt."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 31,
+    "datei": "exam14",
+    "frage": "Was sind Kennzeichen von Spiel?",
+    "optionen": [
+      "Die Spielpartner wechseln des Öfteren ihre Rollen (z.B. vom Wegrennenden zum Hinterherrennenden).",
+      "Das Spiel findet in gespannter Umgebung statt.",
+      "Es wird immer das gleiche gemacht, wie z.B. das Werfen und Zurückbringen beim Spiel mit dem Ball.",
+      "Beim Spielen wird nie geknurrt."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 32,
+    "datei": "exam14",
+    "frage": "Kennzeichen von Angst bei einem Hund sind ...",
+    "optionen": [
+      "die hoch aufgerichtete Rute.",
+      "aufmerksam nach vorne gerichtete Ohren.",
+      "Vermeidung des Blickkontaktes.",
+      "eine entspannte Körperhaltung."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 33,
+    "datei": "exam14",
+    "frage": "Sie entdecken den leer geräumten Küchenmülleimer und sind wirklich sauer. Haben Hunde ein schlechtes Gewissen?",
+    "optionen": [
+      "Das kommt auf die Erziehung des Hundes an.",
+      "Nein, sie reagieren auf die Körpersprache ihres aufgebrachten Menschen.",
+      "Ja, denn Hunde können zwischen Gut und Böse unterscheiden.",
+      "Das kommt ganz auf die Hunderasse an."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 34,
+    "datei": "exam14",
+    "frage": "Welches Verhalten Ihres Kindes könnte für den Hund bedrohlich wirken?",
+    "optionen": [
+      "Im Kinderzimmer beim Spielen laut zu reden, wenn der Hund im Flur liegt.",
+      "Dem Hund eine Scheibe Wurst hinhalten.",
+      "Wenn das Kind mehrere Tage krank im Bett liegt.",
+      "Den Hund beim Fressen stören."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 35,
+    "datei": "exam14",
+    "frage": "Welche Spiele mit dem Hund sind auch für Kinder geeignet?",
+    "optionen": [
+      "Zerren am Seil.",
+      "Inliner- oder Radfahren.",
+      "Suchspiele.",
+      "Rauf- und Jagdspiele."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 1,
+    "datei": "exam15",
+    "frage": "Ist es ein Zeichen von Aggression, wenn ein Hund auf dem Spaziergang zu einer fremden Person hinrennt und diese unvermittelt anspringt?",
+    "optionen": [
+      "Nicht unbedingt, aber es ist ein Verhalten, das man dem Hund frühzeitig abgewöhnen sollte.",
+      "Ja, Anspringen ist ein aggressives Verhalten.",
+      "Nein, das Anspringen ist als Spielaufforderung zu verstehen.",
+      "Nein, es ist ein Zeichen großer Zuneigung."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 2,
+    "datei": "exam15",
+    "frage": "Man ertappt zwei Hunde beim Deckakt in der Phase des „Hängens“. Was kann man tun?",
+    "optionen": [
+      "Man sollte den Rüden so schnell wie möglich von der Hündin wegreißen, wenn kein Nachwuchs erwünscht ist.",
+      "Man kann in diesem Moment nichts mehr tun. Die Dinge nehmen ihren Lauf. Man sollte möglichst sofort danach mit dem Tierarzt über bestehende Möglichkeiten",
+      "Man sollte die Hunde schnellstmöglich mit kaltem Wasser übergießen, um den Deckakt zu unterbinden und eine Trächtigkeit zu verhindern.",
+      "Man darf die Tiere trennen, um keine Welpen zu bekommen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 3,
+    "datei": "exam15",
+    "frage": "Ein Hund wird im Welpenalter schon mit den unterschiedlichsten Situationen konfrontiert. Welche Auswirkungen sind zu erwarten?",
+    "optionen": [
+      "Hunde, die als Welpen in positiver Weise ausreichend viele Reizsituationen erleben konnten, sind später selbstsicherer.",
+      "Eine „Überstimulation“ durch zu viele oder negative Reize ist unwahrscheinlich.",
+      "Ausreichende Erfahrungen im Welpenalter sind für eine optimale Entwicklung des Gehirns nicht erforderlich.",
+      "Wenn Hunde schon als Welpe viel kennen lernen, werden sie nervös und sind später schwer zu halten."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 4,
+    "datei": "exam15",
+    "frage": "Gibt es Bestrafungen, die man als „artgerecht“ bezeichnen kann?",
+    "optionen": [
+      "Ja, zum Beispiel Schläge, denn Hunde sind untereinander auch nicht zimperlich.",
+      "Ja, lautes Anschreien und gleichzeitiges leichtes Schlagen mit einer Zeitung.",
+      "Ja, Ignorieren, wenn es die Situation zulässt.",
+      "Ja, Schütteln am Nackenfell, denn das macht die Mutterhündin auch mit ungezogenen Welpen."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 5,
+    "datei": "exam15",
+    "frage": "Sie möchten mit Ihrem Hund das Kommando „Sitz“ einüben. Wie gehen Sie vor?",
+    "optionen": [
+      "Sie üben jeweils kurz und mehrmals am Tag.",
+      "Sie üben bis der Hund keine Lust mehr hat.",
+      "Sie üben immer zur gleichen Uhrzeit und mindestens eine Stunde lang.",
+      "Sie üben einmalig solange am Stück weiter, bis der Hund „Sitz“ kann."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 6,
+    "datei": "exam15",
+    "frage": "Welche der folgenden Möglichkeiten sind die wichtigsten Dinge im Umgang mit dem Hund?",
+    "optionen": [
+      "Geduld, Lob und Konsequenz.",
+      "Härte.",
+      "Laute und kurze Kommandos.",
+      "Gleichberechtigung."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 7,
+    "datei": "exam15",
+    "frage": "Ihr Hund möchte mit Ihren neuen Schuhen spielen. Was tun Sie?",
+    "optionen": [
+      "Sie bieten ihm als Alternative Ihre alten Schuhe an, denn die kann er ruhig kaputt machen.",
+      "Sie bieten ihm als Alternative ein Hundespielzeug an und räumen Ihre Schuhe weg.",
+      "Sie kaufen ihm auch ein Paar (billige) neue Schuhe zum Spielen.",
+      "Sie schimpfen ihn aus, nehmen ihm die Schuhe weg und schicken ihn streng auf seinen Platz."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 8,
+    "datei": "exam15",
+    "frage": "Welche der hier angegebenen Kriterien machen einen guten Welpenspielkurs aus?",
+    "optionen": [
+      "Hunde jeden Alters dürfen teilnehmen.",
+      "Das Alter der Hunde liegt zwischen 6 und 12 Monaten.",
+      "Die Gruppengröße beträgt maximal 6 bis 8 Hunde pro Betreuungsperson.",
+      "Es wird ausschließlich gespielt."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 9,
+    "datei": "exam15",
+    "frage": "Ist es empfehlenswert, dass ein Welpe an professionell geleiteten Welpenspielstunden teilnimmt?",
+    "optionen": [
+      "Ja, aber nur, wenn er allein im Wurf war und keine Gelegenheit hatte, andere Welpen kennen zu lernen.",
+      "Ja, Kontakte mit altersgleichen Hunden unter professioneller Aufsicht sind jederzeit zu empfehlen.",
+      "Nein, der Welpe hatte mit seinen Wurfgeschwistern ausreichend Kontakte.",
+      "Nein, wenn Sie ausreichend Zeit für ihn aufbringen können."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 10,
+    "datei": "exam15",
+    "frage": "Mein Hund hat beim Tierarzt auf dem Tisch sehr viel Angst. Er ist unruhig und zappelig. Manchmal knurrt er auch, wenn ihm etwas unangenehm ist. Ist es günstig dem Hund gut zuzureden?",
+    "optionen": [
+      "Ja, ich sollte möglichst die ganze Zeit mit dem Hund reden, um ihn zu beruhigen.",
+      "Nein, ich sollte gar nicht mit ihm reden, weil mein Hund lernen muss, mit derartigen Situationen alleine klar zu kommen.",
+      "Nein, ich sollte nur in den Momenten mit ihm reden, wenn er sich brav verhält und nicht knurrt.",
+      "Gut zureden ist nicht richtig. Statt dessen sollte man ihn einmal laut anschreien, damit er aufhört sich so aufzuführen."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 11,
+    "datei": "exam15",
+    "frage": "Macht die Fütterung mit rohem, blutigem Fleisch einen Hund aggressiv?",
+    "optionen": [
+      "Ja, wenn die Hunde einmal Blut geschmeckt haben, wollen sie es immer wieder haben.",
+      "Nein, der Geschmack des Fressens hat nichts mit der Aggressionsbereitschaft zu tun.",
+      "Ja, denn der Eiweißgehalt im Futter ist sehr hoch.",
+      "Nein, weil der Hund zufrieden ist, wenn er rohes, blutiges Fleisch gefressen hat und dann keinen Grund mehr zu aggressiven Verhalten hat."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 12,
+    "datei": "exam15",
+    "frage": "Ihr neu gekaufter Welpe will keine Treppen steigen. Was tun Sie?",
+    "optionen": [
+      "Vorerst tragen Sie das Tier; wenn es sich eingelebt hat, können Sie anfangen, das Treppensteigen zu üben.",
+      "Sie ziehen den Hund einfach die ersten Tage die Treppe hinauf und hinab; er wird es bald lernen.",
+      "Hunde dürfen nie Treppen steigen, ich trage ihn natürlich.",
+      "Ich muss meinen Hund bis zum 12. Lebensmonat die Treppe hochtragen."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 13,
+    "datei": "exam15",
+    "frage": "Sie entdecken im Kot Ihres Hundes einen oder mehrere Würmer. Was tun Sie?",
+    "optionen": [
+      "Sie lassen den Hund 2-3 Tage hungern. In dieser Zeit sterben alle Würmer ab.",
+      "Sie konsultieren Ihren Tierarzt.",
+      "Sie geben dem Hund Knoblauchzehen zu fressen, damit wird jeglicher Wurmbefall beseitigt.",
+      "Es besteht kein Handlungsbedarf. Würmer leben nur wenige Wochen und sterben dann von selbst."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 14,
+    "datei": "exam15",
+    "frage": "Sie wollen eine Fahrradtour mit Ihrem Hund machen. Welche Maßnahmen empfehlen sich?",
+    "optionen": [
+      "Die Leine sollte möglichst lang gelassen werden, damit der Hund einen großen Radius ablaufen kann.",
+      "Der Hund sollte spezielle Laufschuhe tragen, damit er sich nicht wund läuft.",
+      "Die Hundeleine sollte am Lenker befestigt werden, damit ein schneller Zugriff im Notfall möglich ist.",
+      "Der Hund sollte dazu entsprechend trainiert sein und die nötige Kondition haben."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 15,
+    "datei": "exam15",
+    "frage": "Welche Bedürfnisse des Hundes müssen bei tiergerechter Haltung täglich ausreichend erfüllt werden?",
+    "optionen": [
+      "Der Hund muss ausreichend, d.h. mehrere Stunden täglich geistig und körperlich gefordert werden.",
+      "Der Hund muss jeden Tag mindestens zweimal 2-3 Stunden spazieren gehen.",
+      "Der Hund muss täglich mindestens zwei Mahlzeiten erhalten.",
+      "Der Hund sollte vorwiegend in einer Zwingeranlage mit gut isoliertem Boden gehalten werden."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 16,
+    "datei": "exam15",
+    "frage": "Was versteht man unter Sozialisations- und Habituationsphase (sensible Phase)?",
+    "optionen": [
+      "Die Tageszeiten, in denen der Hund besonders sensibel ist, z.B. morgens.",
+      "Die Zeitspanne, in der Hunde kritisch reagieren können, z.B. beim Fressen oder wenn man sie aufweckt.",
+      "Die Zeit zwischen 3. und 14. Lebenswoche, hier ist der Hund ganz besonders aufnahme- und lernfähig.",
+      "Die Phase bis zum Öffnen der Augen. Mit sensibler Phase ist die besondere Sensibilität der Haut durch Berührung in dieser Zeit gemeint."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 17,
+    "datei": "exam15",
+    "frage": "Welche der hier genannten Maßnahmen sind bei der Sauberkeitserziehung sinnvoll?",
+    "optionen": [
+      "Wenn der Welpe aufwacht, gehe ich mit ihm raus.",
+      "Wenn ich ihn dabei erwische, wie er in die Wohnung pinkelt, schüttele ich ihn am Nackenfell und schmeiße ihn raus.",
+      "Ich stupse seine Nase in das Pippi auf dem Teppich, damit er weiß, dass er das nicht darf!",
+      "Ich passe auf, dass er nicht zu viel trinkt."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 18,
+    "datei": "exam15",
+    "frage": "Welcher der folgenden Sätze ist nicht zutreffend?",
+    "optionen": [
+      "Der Hund besitzt mehr Riechzellen als der Mensch.",
+      "In der Haut des Hundes befinden sich Tast-, Temperatur- und Schmerzsinneszellen.",
+      "Der Hund sieht schärfer als der Mensch.",
+      "Hunde sind Bewegungsseher."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 19,
+    "datei": "exam15",
+    "frage": "Welche der folgenden Bestimmungen gelten in allen Bundesländern?",
+    "optionen": [
+      "Es ist verboten, einen Hund freilaufend neben dem Fahrrad laufen zu lassen.",
+      "Es ist verboten, einen Hund neben dem Kraftfahrzeug laufen zu lassen.",
+      "Es ist verboten, einen Hund freilaufend neben dem Pferd laufen zu lassen.",
+      "Es ist grundsätzlich verboten, einen Hund in der Stadt freilaufen zu lassen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 20,
+    "datei": "exam15",
+    "frage": "Wie sollte ein Hundehalter vorbeugen, um im Falle eines durch seinen Hund verursachten Schadens rechtlich abgesichert zu sein?",
+    "optionen": [
+      "Indem er einen guten Rechtsanwalt nach dem Vorfall aufsucht.",
+      "Indem er eine Haftpflichtversicherung abschließt.",
+      "Indem er seinen Hund gut erzieht.",
+      "Indem er der zuständigen Gemeinde den Erwerb des Tieres anzeigt."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 21,
+    "datei": "exam15",
+    "frage": "Welche der folgenden Aussagen trifft für den Handel mit Hunden in Deutschland zu?",
+    "optionen": [
+      "Der Handel mit Hunden aus dem Ausland ist grundsätzlich verboten.",
+      "Den Handel mit Hunden regelt jedes Bundesland im eigenen Ermessen.",
+      "Ohne Einwilligung der Erziehungsberechtigten dürfen Hunde nicht an Kinder und Jugendliche unter 16 Jahren verkauft oder verschenkt werden.",
+      "Wer einen Hund verkauft, muss den Verkauf dem zuständigen Finanzamt melden."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 22,
+    "datei": "exam15",
+    "frage": "Müssen Hundehalter in Niedersachsen eine Haftpflichtversicherung für Tierhalter abschließen?",
+    "optionen": [
+      "Der Abschluss einer Haftpflichtversicherung für Tierhalter ist in Deutschland vorgeschrieben.",
+      "Der Abschluss einer Haftpflichtversicherung für Tierhalter ist in Niedersachsen gesetzlich vorgeschrieben.",
+      "Eine Haftpflichtversicherung für Tierhalter braucht man eigentlich nicht.",
+      "Der Abschluss einer Haftpflichtversicherung für Tierhalter ist für das Halten von „großen“ Hunden (über 20 kg Körpergewicht) vorgeschrieben."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 23,
+    "datei": "exam15",
+    "frage": "Welche Vorgaben für die Sachkunde der Hundehalter treffen zu?",
+    "optionen": [
+      "Die theoretische Sachkundeprüfung muss abgelegt werden, wenn der Hund durch Beißunfälle auffällig geworden ist.",
+      "Jeder, der bereits einen Hund hatte, ist sachkundig.",
+      "Die theoretische Sachkundeprüfung ist nach Aufnahme der Hundehaltung abzulegen.",
+      "Mit einem „gefährlichen“ Hund muss die praktische Prüfung erneut abgelegt werden."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 24,
+    "datei": "exam15",
+    "frage": "Gibt es spezielle gesetzliche Regelungen, die bei der Zucht von Hunden zu beachten sind?",
+    "optionen": [
+      "Ja, es gibt tierschutzrechtliche Regelungen.",
+      "Ja, die Zucht von Rassehunden wird im Tierzuchtgesetz geregelt.",
+      "Nein, das Züchten unterliegt keinerlei gesetzlichen Bestimmungen.",
+      "Ja, die Zucht von sogenannten „Kampfhunden“ ist in Niedersachsen verboten."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 25,
+    "datei": "exam15",
+    "frage": "Muss der „Sachkundenachweis“ beim Führen eines Hundes mitgeführt werden?",
+    "optionen": [
+      "Ja, ein Nachweis muss beim Führen des Hundes in der Öffentlichkeit mitgeführt werden.",
+      "Auf der Steuermarke wird die Sachkunde des Halters vermerkt, diese muss vom Hund getragen werden.",
+      "Die bestandene Sachkunde wird im Mikrochip des Hundes abgespeichert.",
+      "Die Sachkundebescheinigung muss nicht mitgeführt werden."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 26,
+    "datei": "exam15",
+    "frage": "Ist es ratsam, einen Rassehund zu kaufen oder lieber einen Mischling?",
+    "optionen": [
+      "Lieber einen Rassehund, sie sind edler und wertvoller.",
+      "Lieber ein Mischlingstier, diese sind gelehriger.",
+      "Man sollte den Hund kaufen, der am besten zur Person passt, egal ob Rasse- oder Mischlingstier.",
+      "Lieber ein Mischlingstier, aber nur wenn beide Elternteile des Hundes reinrassig sind."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 27,
+    "datei": "exam15",
+    "frage": "Gibt es besonders aggressive Hunderassen?",
+    "optionen": [
+      "Große Hunderassen sind aggressiver als kleine Rassen.",
+      "Rassehunde sind nicht aggressiv, das sind nur Mischlinge.",
+      "Jagdhunde oder Staffordshire Bullterrier.",
+      "Es gibt innerhalb jeder Rasse mehr oder weniger aggressive Hunde."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 28,
+    "datei": "exam15",
+    "frage": "Wann kann eine Scheinträchtigkeit bei einer Hündin auftreten?",
+    "optionen": [
+      "Direkt nach der Läufigkeit.",
+      "4 – 9 Wochen nach der Läufigkeit.",
+      "Unabhängig von der Läufigkeit.",
+      "Hündinnen werden nur scheinträchtig, wenn sie gedeckt wurden, aber die Eizellen nicht befruchtet worden sind."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 29,
+    "datei": "exam15",
+    "frage": "Wie verhalten Sie sich, wenn Ihnen ein Jogger entgegenkommt und Ihr Hund frei läuft?",
+    "optionen": [
+      "Ich brauche nichts zu unternehmen, weil mein Hund höchstens zu dem Jogger hinläuft, ihn aber nicht belästigt oder beißt.",
+      "Ich rufe meinen Hund zu mir, leine ihn an und lasse ihn erst wieder los, wenn ich sicher weiß, dass er den Jogger nicht verfolgen wird.",
+      "Ich renne ein Stückchen mit dem Jogger mit. Das lenkt meinen Hund vom Jogger ab, denn er konzentriert sich dann nur auf mich.",
+      "Ich bitte den Jogger möglichst langsam zu laufen, damit er meinen Hund nicht zum Hinterherrennen verleitet."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 30,
+    "datei": "exam15",
+    "frage": "Ist es Spiel, wenn eine Gruppe von Hunden einem unsicheren Hund hinterher rennt und ihn in die Enge drängt?",
+    "optionen": [
+      "Nein, das nennt man Beuteaggression.",
+      "Nein, das könnte man als Mobbing bezeichnen.",
+      "Nein, es handelt sich um einen so genannten Kommentkampf.",
+      "Ja, das ist eine typische Situation im Spiel."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 31,
+    "datei": "exam15",
+    "frage": "Auf dem Hundespaziergang kommt Ihnen ein Reiter entgegen. Wie soll man sich verhalten ?",
+    "optionen": [
+      "Wenn der Hund Pferde kennt, braucht man nichts zu unternehmen.",
+      "Man sollte den Reitern zurufen, das der Hund pferdefreundlich ist und der Reiter sich keine Sorgen zu machen braucht.",
+      "Wenn der Reiter nur Schritt reitet, ist keine Gefahr gegeben, denn das langsame Reiten verleitet nicht zum Jagen.",
+      "Man sollte seinen Hund grundsätzlich unter Kontrolle nehmen, um Unfälle zu vermeiden."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 32,
+    "datei": "exam15",
+    "frage": "Darf man zulassen, dass ein fremdes Kind den eigenen Hund streichelt?",
+    "optionen": [
+      "Ja, wenn das Kind vorher fragt, der Hund \"kinderlieb\" ist und die Situation passt.",
+      "Ja, wenn der Hund freundlich mit Kindern ist, lässt man Kind und Hund spielen, solange sie mögen.",
+      "Ja, denn auf diese Weise lernen Kinder den Umgang mit Hunden. Der Hund sollte festgehalten werden, damit das Kind beliebig lange Zeit den Hund streicheln und liebkosen kann.",
+      "Nein, Kontakte zwischen Kindern und Hunden sollen grundsätzlich verhindert werden, da jeder Hund beißen kann und deshalb eine Gefahr darstellt."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 33,
+    "datei": "exam15",
+    "frage": "Ihnen kommt beim Spaziergehen mit Ihrem freilaufenden Hund eine Frau mit Krückstock entgegen. Wie sollten Sie sich verhalten?",
+    "optionen": [
+      "Sie rufen Ihren Hund zu sich, er soll beim Vorbeigehen in Ihrer Nähe bleiben.",
+      "Sie rufen Ihren Hund nicht, denn Sie wissen, dass er nichts tut, und können sich auf ihn verlassen.",
+      "Sie lassen Ihren Hund hingehen, da er solche Menschen kennen lernen soll.",
+      "Sie rufen der Frau zu, dass Ihr Hund alle Menschen liebt und den Krückstock für die Dame aufheben könnte, wenn er herunterfällt."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 34,
+    "datei": "exam15",
+    "frage": "Eine gute Bindung des Hundes zum Menschen wird gefördert durch?",
+    "optionen": [
+      "Dem Hund unkontrollierten Freilauf gewähren.",
+      "Regelmäßige Sozialkontakte, konsequente Führung und Spiel.",
+      "Ein geregeltes Leben.",
+      "Allein viel Spiel mit dem Hund."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 35,
+    "datei": "exam15",
+    "frage": "Ihr Hund springt um Sie herum; die Ohren sind z.B. angelegt, der Fang ist leicht geöffnet, er senkt ständig seinen Brustkorb in Richtung Boden, das Hinterteil bleibt aufgerichtet, der Schwanz wedelt. Wie ist die Situation zu bewerten?",
+    "optionen": [
+      "Der Hund ist aggressiv und wird gleich zubeißen.",
+      "Der Hund hat Angst und will sich bei Ihnen verstecken.",
+      "Der Hund zeigt Spielaufforderungsverhalten.",
+      "Wenn der Hund dieses Verhalten sehr häufig zeigt, hat es nichts zu bedeuten."
+    ],
+    "richtigeIndex": 2
+  }
+]

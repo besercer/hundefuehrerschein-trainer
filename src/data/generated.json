@@ -1,0 +1,613 @@
+{
+  "themengebiete": {
+    "HUNDEHALTUNG_TIERSCHUTZ": "Anforderungen an die Hundehaltung (Tierschutzrecht)",
+    "SOZIALVERHALTEN_RASSE": "Sozialverhalten & rassespezifische Eigenschaften",
+    "GEFAHRENSITUATIONEN": "Erkennen & Beurteilen von Gefahrensituationen",
+    "ERZIEHUNG_AUSBILDUNG": "Erziehen & Ausbilden von Hunden",
+    "RECHTSVORSCHRIFTEN": "Rechtsvorschriften für den Umgang mit Hunden"
+  },
+  "fragen": [
+    {
+      "id": "gen_2871d5e6",
+      "frage": "Welches Gesetz regelt in Niedersachsen die Anleinpflicht in der freien Landschaft während der Brut- und Setzzeit?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Das Niedersächsische Gesetz über den Wald und die Landschaftsordnung (NWaldLG), § 33.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Die Straßenverkehrsordnung (StVO).",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Das Bundesjagdgesetz allein.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Es gibt dafür keine gesetzliche Grundlage.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "§ 33 NWaldLG ordnet die Anleinpflicht in der freien Landschaft während der allgemeinen Brut-, Setz- und Aufzuchtzeit (1. April – 15. Juli) an.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Brut- und Setzzeit NWaldLG § 33",
+      "schwierigkeit": "mittel",
+      "quelle": "ML Niedersachsen — FAQ „Mit dem Hund in der freien Landschaft“",
+      "herkunft": "generiert",
+      "bundeslandbezug": "niedersachsen",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://www.ml.niedersachsen.de/startseite/themen/wald_holz_jagd/wald_und_forstwirtschaft/mit-dem-hund-in-der-freien-landschaft-faq-132036.html"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_3356965e",
+      "frage": "Welche Stelle stellt in Niedersachsen offiziell fest, dass ein Hund gefährlich ist?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Die zuständige Fachbehörde.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Jeder Nachbar durch Anzeige.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Der Tierarzt im Rahmen der Impfung.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Der Hundeverein, in dem der Hund gemeldet ist.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "Nach § 7 NHundG trifft die Fachbehörde die Feststellung der Gefährlichkeit, wenn Tatsachen eine über das natürliche Maß hinausgehende Aggressivität belegen.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Gefährliche Hunde NHundG § 7",
+      "schwierigkeit": "mittel",
+      "quelle": "NHundG § 7 (NI-VORIS)",
+      "herkunft": "generiert",
+      "bundeslandbezug": "niedersachsen",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://voris.wolterskluwer-online.de/browse/document/256a5b99-0cca-3cc5-bfe9-7d576c1d70a0"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_3e763a74",
+      "frage": "Welche Voraussetzungen müssen für die Erlaubnis erfüllt sein, einen behördlich für gefährlich erklärten Hund weiter halten zu dürfen?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Bestandene praktische Sachkundeprüfung mit dem Hund, nachgewiesener Wesenstest sowie Kennzeichnung und Haftpflichtversicherung.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Allein die Zahlung einer erhöhten Hundesteuer.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Nur eine schriftliche Erklärung des Halters, dass der Hund harmlos ist.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Es ist generell verboten, einen solchen Hund zu halten.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "§ 10 NHundG verlangt u. a. eine nach der Gefährlichkeitsfeststellung mit dem Hund bestandene praktische Sachkundeprüfung (§ 3), einen Wesenstest (§ 13) sowie Kennzeichnung (§ 4) und Versicherung (§ 5).",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Erlaubnis gefährlicher Hund NHundG § 10",
+      "schwierigkeit": "mittel",
+      "quelle": "NHundG § 10 (NI-VORIS)",
+      "herkunft": "generiert",
+      "bundeslandbezug": "niedersachsen",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://voris.wolterskluwer-online.de/browse/document/0e06e82f-6ac7-38a9-8c1a-ff3e4c3978c7"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_4140078b",
+      "frage": "Ab welchem Alter muss ein Hund in Niedersachsen mit einem elektronischen Kennzeichen (Transponder) versehen sein?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Wenn er älter als sechs Monate ist.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Sofort ab der Geburt.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Erst ab einem Alter von drei Jahren.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Eine Kennzeichnungspflicht besteht in Niedersachsen nicht.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "Nach § 4 NHundG ist ein Hund, der älter als sechs Monate ist, durch einen Transponder mit Kennnummer zu kennzeichnen.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Kennzeichnung NHundG § 4",
+      "schwierigkeit": "mittel",
+      "quelle": "NHundG § 4 (NI-VORIS)",
+      "herkunft": "generiert",
+      "bundeslandbezug": "niedersachsen",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://voris.wolterskluwer-online.de/browse/document/85ee53fb-73ea-319a-9988-b27e938932f6"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_4a718e78",
+      "frage": "Wie dürfen Hunde in Hannover in öffentlichen Verkehrsmitteln befördert werden?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Angeleint und unter Aufsicht; potenziell gefährdende Hunde zusätzlich mit Maulkorb, nicht auf Sitzplätzen.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Frei laufend, solange der Hund gehorcht.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Hunde sind im ÖPNV generell verboten.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Nur in einer geschlossenen Transportbox, niemals an der Leine.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "Im ÖPNV gilt: angeleint und beaufsichtigt; potenziell gefährdende Hunde mit Maulkorb, und Hunde gehören nicht auf Sitzplätze.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "ÖPNV Hannover",
+      "schwierigkeit": "mittel",
+      "quelle": "Landeshauptstadt Hannover — Anleinpflicht für Hunde und Ausnahmen",
+      "herkunft": "generiert",
+      "bundeslandbezug": "hannover",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://www.hannover.de/Leben-in-der-Region-Hannover/Gesundheit/Veterin%C3%A4rwesen/Tierschutz/Hundehaltung/Anleinpflicht-f%C3%BCr-Hunde-und-Ausnahmen-in-Hannover"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_535a7dd8",
+      "frage": "Gilt in der Stadt Hannover eine flächendeckende, ganzjährige Leinenpflicht im gesamten Stadtgebiet?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Nein, eine flächendeckende ganzjährige Anleinpflicht besteht nicht; sie gilt nur in bestimmten Bereichen.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Ja, im gesamten Stadtgebiet müssen Hunde ganzjährig angeleint sein.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Ja, aber nur an Werktagen zwischen 6 und 22 Uhr.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Nein, in Hannover gibt es überhaupt keine Anleinpflicht.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "Hannover hat keine flächendeckende Anleinpflicht. Sie gilt aber ganzjährig in bestimmten Bereichen (z. B. Stadtbezirk Mitte, Fußgängerzonen, im Umkreis von 50 m zu Kitas/Schulen, in öffentlichen Grünanlagen).",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Leinenpflicht Hannover",
+      "schwierigkeit": "mittel",
+      "quelle": "Landeshauptstadt Hannover — Anleinpflicht für Hunde und Ausnahmen",
+      "herkunft": "generiert",
+      "bundeslandbezug": "hannover",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://www.hannover.de/Leben-in-der-Region-Hannover/Gesundheit/Veterin%C3%A4rwesen/Tierschutz/Hundehaltung/Anleinpflicht-f%C3%BCr-Hunde-und-Ausnahmen-in-Hannover"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_5789c027",
+      "frage": "In welchen Bereichen Hannovers besteht ganzjährig eine ausnahmslose Anleinpflicht?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Im Stadtbezirk Mitte, in Fußgängerzonen, im Umkreis von 50 m zu Kitas und Schulen sowie in öffentlichen Grünanlagen.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Ausschließlich auf Friedhöfen.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Nur auf privaten Grundstücken.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Nur in der Brut- und Setzzeit, sonst nirgends.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "Die Hunde-Verordnung der Landeshauptstadt nennt u. a. den Stadtbezirk Mitte, Fußgängerzonen, einen 50-m-Umkreis um Kitas/Schulen und öffentliche Anlagen als Bereiche mit ganzjähriger Anleinpflicht.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Leinenpflicht Hannover",
+      "schwierigkeit": "mittel",
+      "quelle": "Landeshauptstadt Hannover — Anleinpflicht für Hunde und Ausnahmen",
+      "herkunft": "generiert",
+      "bundeslandbezug": "hannover",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://www.hannover.de/Leben-in-der-Region-Hannover/Gesundheit/Veterin%C3%A4rwesen/Tierschutz/Hundehaltung/Anleinpflicht-f%C3%BCr-Hunde-und-Ausnahmen-in-Hannover"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_74b4f8bc",
+      "frage": "Ist das dauerhafte Anbinden (Anbindehaltung) von Hunden in Deutschland zulässig?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Nein, die Anbindehaltung ist grundsätzlich verboten; nur eng begrenzte Ausnahmen (z. B. kurzzeitig unter Aufsicht) sind möglich.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Ja, sofern die Kette mindestens einen Meter lang ist.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Ja, ohne Einschränkungen.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Nur nachts ist sie verboten.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "§ 7 Tierschutz-Hundeverordnung verbietet die Anbindehaltung grundsätzlich; zulässig sind nur eng begrenzte Ausnahmen unter Begleitung/Aufsicht.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Anbindehaltung TierSchHuV § 7",
+      "schwierigkeit": "mittel",
+      "quelle": "Tierschutz-Hundeverordnung § 7 (gesetze-im-internet.de)",
+      "herkunft": "generiert",
+      "bundeslandbezug": "allgemein",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://www.gesetze-im-internet.de/tierschhuv/__7.html"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_7a00a7d9",
+      "frage": "Was wird für eine Reise mit dem Hund innerhalb der EU regelmäßig benötigt?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Eine gültige Tollwutimpfung, eine Kennzeichnung per Mikrochip und ein EU-Heimtierausweis.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Nur ein Foto des Hundes.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Eine Sondergenehmigung der jeweiligen Stadt.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Gar nichts — Hunde dürfen ohne Dokumente mitreisen.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "Für innereuropäische Reisen werden u. a. eine gültige Tollwutimpfung, ein Mikrochip (individuelle Kennzeichnung) und ein EU-Heimtierausweis verlangt.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "EU-Reise mit Hund",
+      "schwierigkeit": "mittel",
+      "quelle": "EU — Your Europe: Reisen mit Heimtieren",
+      "herkunft": "generiert",
+      "bundeslandbezug": "allgemein",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_de.htm"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_81b4dddb",
+      "frage": "Was gilt in Hannover zusätzlich während der Brut- und Setzzeit (1. April bis 15. Juli)?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Eine generelle Anleinpflicht in Wäldern und der freien Landschaft, teils auch auf Hundeauslaufflächen.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Ein vollständiges Hundeverbot in allen Parks.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Hunde dürfen dann ausnahmslos überall frei laufen.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Die Anleinpflicht entfällt in dieser Zeit komplett.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "Während der Brut- und Setzzeit besteht (über § 33 NWaldLG hinaus) im Stadtgebiet eine generelle Anleinpflicht in Wäldern und freier Landschaft, die zeitweise auch Auslaufflächen betrifft.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Brut- und Setzzeit Hannover",
+      "schwierigkeit": "mittel",
+      "quelle": "Landeshauptstadt Hannover — Brut- und Setzzeit",
+      "herkunft": "generiert",
+      "bundeslandbezug": "hannover",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://www.hannover.de/Service/Presse-Medien/Landeshauptstadt-Hannover/Aktuelle-Meldungen-und-Veranstaltungen/Anleinpflicht-f%C3%BCr-Hunde-w%C3%A4hrend-der-Brut-und-Setzzeit"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_b90ec75b",
+      "frage": "Knüpft das Niedersächsische Hundegesetz (NHundG) die Einstufung als „gefährlicher Hund“ an bestimmte Rassen (Rasseliste)?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Nein, das Gesetz verzichtet auf Rasselisten; maßgeblich ist das Verhalten des einzelnen Hundes.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Ja, es gibt eine feste Liste verbotener Kampfhundrassen.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Ja, aber nur für Hunde mit Stammbaum.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Rassen sind nur für die Höhe der Hundesteuer relevant.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "Niedersachsen verzichtet ausdrücklich auf Rasselisten (LAVES). Die Gefährlichkeit wird einzelfall- und verhaltensbezogen nach § 7 NHundG festgestellt.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Gefährliche Hunde NHundG § 7",
+      "schwierigkeit": "mittel",
+      "quelle": "LAVES Niedersachsen — NHundG-Übersicht",
+      "herkunft": "generiert",
+      "bundeslandbezug": "niedersachsen",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://www.laves.niedersachsen.de/startseite/tiere/tierschutz/tierhaltung/das-niedersaechsische-hundegesetz-nhundg-110827.html"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_c9ffe2e0",
+      "frage": "Wie hoch ist die gesetzliche Mindestversicherungssumme der Hundehalter-Haftpflicht in Niedersachsen?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "500.000 Euro für Personenschäden und 250.000 Euro für Sachschäden.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "100.000 Euro pauschal für alle Schäden.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "1.000.000 Euro ausschließlich für Sachschäden.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Es gibt keine gesetzlich festgelegte Mindestsumme.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "§ 5 NHundG schreibt eine Haftpflichtversicherung mit mindestens 500.000 € (Personenschäden) und 250.000 € (Sachschäden) für Hunde über sechs Monate vor.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Haftpflicht NHundG § 5",
+      "schwierigkeit": "mittel",
+      "quelle": "NHundG § 5 (NI-VORIS)",
+      "herkunft": "generiert",
+      "bundeslandbezug": "niedersachsen",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://voris.wolterskluwer-online.de/browse/document/6dcb11e1-618a-36b4-b3ef-896212c43a15"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_d122b9b8",
+      "frage": "Wer kann in Niedersachsen von der Sachkundeprüfung befreit sein?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Wer in den letzten zehn Jahren mindestens zwei Jahre ununterbrochen einen Hund gehalten hat, sowie z. B. Tierärztinnen und Tierärzte.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Jeder, der schon einmal einen Hund gesehen hat.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Ausschließlich Personen über 70 Jahre.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Niemand — die Prüfung ist ausnahmslos für alle Pflicht.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "§ 3 Abs. 5 NHundG nennt Befreiungstatbestände, u. a. die langjährige Hundehaltung (≥ 2 Jahre in den letzten 10 Jahren) und Tierärzte. Für einen für gefährlich erklärten Hund gelten diese Befreiungen jedoch nicht.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Sachkunde NHundG § 3",
+      "schwierigkeit": "mittel",
+      "quelle": "NHundG § 3 (NI-VORIS)",
+      "herkunft": "generiert",
+      "bundeslandbezug": "niedersachsen",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://voris.wolterskluwer-online.de/browse/document/6690cb97-3777-3398-ad4e-5086b85b5b0d"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    },
+    {
+      "id": "gen_d2daa2ad",
+      "frage": "In welchen Fällen ist das Kupieren (Amputieren) von Ohren oder Rute eines Hundes in Deutschland ausnahmsweise zulässig?",
+      "optionen": [
+        {
+          "id": "o0",
+          "text": "Bei tierärztlicher (medizinischer) Indikation oder wenn es bei einem jagdlich zu führenden Hund für die vorgesehene Nutzung unerlässlich ist.",
+          "istRichtig": true
+        },
+        {
+          "id": "o1",
+          "text": "Immer, wenn es dem Halter optisch besser gefällt.",
+          "istRichtig": false
+        },
+        {
+          "id": "o2",
+          "text": "Nur bei Hunden, die an Ausstellungen teilnehmen.",
+          "istRichtig": false
+        },
+        {
+          "id": "o3",
+          "text": "Generell ohne jede Voraussetzung.",
+          "istRichtig": false
+        }
+      ],
+      "erklaerung": "§ 6 TierSchG verbietet das Amputieren grundsätzlich. Ausnahmen: tierärztlich indiziert oder bei jagdlich zu führenden Hunden, sofern für die Nutzung unerlässlich und tierärztliche Bedenken nicht entgegenstehen.",
+      "themengebiet": "RECHTSVORSCHRIFTEN",
+      "unterthema": "Kupierverbot TierSchG § 6",
+      "schwierigkeit": "mittel",
+      "quelle": "TierSchG § 6 (gesetze-im-internet.de)",
+      "herkunft": "generiert",
+      "bundeslandbezug": "allgemein",
+      "status": "geprueft",
+      "funddatum": "2026-06-30",
+      "hatDistraktoren": true,
+      "herkunftDetail": {
+        "datei": "tools/import/generate_questions.py",
+        "quellfiles": [
+          "https://www.gesetze-im-internet.de/tierschg/__6.html"
+        ],
+        "abrufdatum": "2026-06-30"
+      }
+    }
+  ]
+}

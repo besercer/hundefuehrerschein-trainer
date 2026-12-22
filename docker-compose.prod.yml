@@ -1,0 +1,11 @@
+# Produktions-Deployment (hinter Host-nginx Reverse-Proxy).
+# Container nur an localhost gebunden; nginx auf dem Host proxyt die Subdomain dorthin.
+# Muster identisch zu pong/zombie-killer auf demselben Server.
+services:
+  app:
+    build: .
+    image: hundefuehrerschein-trainer
+    container_name: hundefuehrerschein
+    ports:
+      - "127.0.0.1:3007:80"
+    restart: unless-stopped

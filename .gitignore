@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+.turbo/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Claude Code (local overrides — platform-specific MCP config etc.)
+.claude/settings.local.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+.playwright-cli/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Skills installer
+skills-lock.json
+
+# Misc
+.vercel/
+.cache/
+
+# Lernmaterial — urheberrechtlich geschützte Quell-PDFs (GovConnect/hundehalter-nds.de).
+# Bleiben lokal, werden NICHT versioniert/verbreitet (siehe docs/concept/sources.md).
+material/
+
+# Python
+__pycache__/
+*.pyc

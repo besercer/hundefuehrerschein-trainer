@@ -1,0 +1,24 @@
+[
+  {
+    "datei": "changed",
+    "frage": "Wenn im Mietvertrag kein Hinweis zu finden ist, ob Tierhaltung erlaubt ist, darf man sich dann einen Hund anschaffen?",
+    "optionen": [
+      "Nein, erst muss man die schriftliche Erlaubnis des Vermieters einholen.",
+      "Ja, aber nur ein Hund, der kleiner als 40 cm Schulterhöhe ist.",
+      "Ja, ansonsten müsste ein Haltungsverbot extra erwähnt werden.",
+      "Nein, man muss sich erst die Zustimmung der anderen Mieter holen."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "datei": "changed",
+    "frage": "Ist die dauerhafte Anbindehaltung eines Hundes in Deutschland grundsätzlich erlaubt?",
+    "optionen": [
+      "Ja, es gibt diesbezüglich keine besonderen Bestimmungen.",
+      "Ja, aber die Anbindevorrichtung muss an Größe und Gewicht des Hundes angepasst sein.",
+      "Nein, die dauerhafte Anbindehaltung von Hunden ist grundsätzlich verboten.",
+      "Ja, an einer speziellen Laufleinenvorrichtung dürfen die Hunde angebunden gehalten werden."
+    ],
+    "richtigeIndex": 2
+  }
+]

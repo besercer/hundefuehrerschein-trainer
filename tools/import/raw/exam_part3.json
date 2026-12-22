@@ -1,0 +1,1262 @@
+[
+  {
+    "nr": 1,
+    "datei": "exam7",
+    "frage": "Wie reagieren Sie am besten, wenn Ihr Hund ängstliches Verhalten beim Anblick eines Gegenstandes zeigt?",
+    "optionen": [
+      "Man sollte den Hund beruhigen und ihm erklären, dass er keinen Grund hat, sich vor diesem Gegenstand zu fürchten.",
+      "Man sollte den Hund für seine Angst bestrafen.",
+      "Man sollte die Angst des Hundes in diesem Augenblick ignorieren und weitergehen.",
+      "Man geht am besten näher mit dem Hund ran und hält die Nase an den Gegenstand, bis er sich nicht mehr fürchtet."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 2,
+    "datei": "exam7",
+    "frage": "Darf ich meinen Hund im Wald ohne Leine laufen lassen?",
+    "optionen": [
+      "Ja, nur nicht in der sogenannten Brut- und Setzzeit.",
+      "Ja, wenn mein Hund nicht jagt, darf ich ihn auch in der Brut- und Setzzeit ohne Leine laufen lassen.",
+      "Ja, sofern landesweite oder kommunale Regelungen keine Leinenpflicht vorschreiben.",
+      "Nein, im Wald sollte der Hund immer angeleint werden."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 3,
+    "datei": "exam7",
+    "frage": "Welche Konsequenzen ergeben sich in Niedersachsen durch die Brut- und Setzzeit?",
+    "optionen": [
+      "Ich darf in dieser Zeit mit dem Hund in der freien Landschaft nur angeleint spazieren gehen.",
+      "Ich darf in dieser Zeit mit dem Hund nicht im Wald spazieren gehen.",
+      "Ich darf in dieser Zeit mit dem Hund nur in entsprechend ausgewiesenen Gebieten spazieren gehen.",
+      "Ich darf in dieser Zeit mit dem Hund nicht in der freien Landschaft spazieren gehen."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 4,
+    "datei": "exam7",
+    "frage": "Sie haben einen Hund aus dem Tierheim geholt, über dessen Vorgeschichte das Tierheim keine Angaben machen kann. Wie sollten Sie sich in der nächsten Zeit bei Spaziergängen verhalten?",
+    "optionen": [
+      "Ich führe den Hund nur an der Leine und lasse mir Zeit, den Hund und sein Verhalten in den verschiedensten Situationen kennen zu lernen.",
+      "Ich lasse den Hund direkt frei laufen, damit er seine neue Umwelt ganz frei und ungezwungen erkunden kann.",
+      "Ich gehe nur noch morgens ganz früh und abends spät mit dem Hund spazieren, damit ich niemandem unterwegs begegne.",
+      "Der Hund sollte im ersten halben Jahr einen Maulkorb tragen."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 5,
+    "datei": "exam7",
+    "frage": "Was muss man bei Übungen mit einem Welpen beachten?",
+    "optionen": [
+      "Man sollte stets konsequent und streng mit ihm umgehen, so ist das in der Natur auch.",
+      "Man sollte täglich mindestens dreimal eine Stunde üben, sonst lernt er nicht.",
+      "Auch bei einem Welpen muss man schon mit mäßigem Druck und Strenge arbeiten, damit er sich gar nicht erst Marotten angewöhnt.",
+      "Übungen sollten spielerisch aufgebaut werden, denn so lernt der Welpe in einer stressfreien Übungsatmosphäre."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 6,
+    "datei": "exam7",
+    "frage": "Stimmt es, dass man älteren Hunden nichts mehr beibringen kann?",
+    "optionen": [
+      "Ja, Hunde, die älter als ein Jahr sind, können nichts mehr lernen.",
+      "Ab einem Alter von ca. 5 Jahren kann ein Hund nichts Neues mehr lernen.",
+      "Nein, aber es ist einfacher schon mit einem Welpen zu üben, denn dann gewöhnt sich der Hund nicht erst etwas Falsches an.",
+      "Nein, da ein Welpe noch gar nichts lernen kann, sollte man mit der Erziehung erst beginnen, wenn der Hund ein halbes Jahr alt ist."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 7,
+    "datei": "exam7",
+    "frage": "Was kann passieren, wenn man einen Hund als Erziehungsmaßnahme häufig und hart bestraft?",
+    "optionen": [
+      "Er wird die Übung schnell und zuverlässig ausführen, denn so lernt er, dass er brav sein muss.",
+      "Strafe ist besser als Leckerlies zu geben, denn sonst wird der Hund verweichlicht.",
+      "Es passiert nichts Schlimmes, denn Hunde verhalten sich untereinander auch rigoros.",
+      "Er könnte unter Umständen aggressiv reagieren, weil er sich bedroht fühlt."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 8,
+    "datei": "exam7",
+    "frage": "Der „Nackengriff“ mit Schütteln des Hundes im Genick ...",
+    "optionen": [
+      "...ist artgerecht.",
+      "...ist eine völlig ungeeignete \"Strafmaßnahme\".",
+      "...empfindet ein Hund als Spiel.",
+      "...ist als \"Strafmaßnahme\" sinnvoll."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 9,
+    "datei": "exam7",
+    "frage": "Wie gehen Sie vor, wenn ihr Welpe in Ihrer Abwesenheit in den Flur uriniert hat?",
+    "optionen": [
+      "Sie schimpfen ihn aus.",
+      "Sie stupsen ihn mit der Nase in das Bächlein.",
+      "Sie ignorieren den Vorfall und gehen mit dem Welpen nach draußen.",
+      "Sie schütteln den Welpen im Nackenfell und entfernen den Urin gründlich, damit er da nicht mehr hinmacht."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 10,
+    "datei": "exam7",
+    "frage": "Sie kommen nach Hause. Ihr Hund war mehrere Stunden allein. In der Zeit hat er den Teppich zerstört. Was machen Sie?",
+    "optionen": [
+      "Sie schimpfen ihn aus und geben ihm zur Strafe abends kein Futter.",
+      "Sie nehmen sich die Zeit und erklären dem Hund, dass Sie doch niemals mehr als 2 Stunden wegbleiben.",
+      "Sie ignorieren Hund und Schaden und besprechen das Problem mit einem verhaltenstherapeutisch geschulten Tierarzt/Trainer.",
+      "Sie setzen dem Hund einfach beim nächsten Alleinlassen einen Maulkorb auf."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 11,
+    "datei": "exam7",
+    "frage": "Der Besuch beim Tierarzt ist für einige Hunde manchmal mit Stress verbunden. Welche Maßnahmen können helfen?",
+    "optionen": [
+      "Sie fragen Ihren Tierarzt, ob Ihr Welpe vor dem Besuch Beruhigungstabletten nehmen darf.",
+      "Sie üben bereits zu Hause Manipulationen wie Zahn- oder Ohrkontrolle.",
+      "Sie schieben den ersten Besuch beim Tierarzt auf, bis der Welpe 4 Monate alt ist. Dann ist er nicht mehr so stressanfällig.",
+      "Sie erzählen Ihrem Welpen vorher ganz genau, was ihn erwartet und trösten ihn."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 12,
+    "datei": "exam7",
+    "frage": "Was ist zu tun, wenn ein Hund, der immer lieb und friedlich war, ganz plötzlich aggressives Verhalten zeigt?",
+    "optionen": [
+      "Der Hund sollte einem Tierarzt vorgestellt werden, denn er könnte Schmerzen oder eine andere Erkrankung haben.",
+      "Man sollte ihn sofort eindrücklich bestrafen, denn so etwas darf man nicht durchgehen lassen.",
+      "Gar nichts. Aggressives Verhalten ist ein normales Hundeverhalten.",
+      "Man sollte die Fütterung umstellen und mehr Kohlenhydrate füttern."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 13,
+    "datei": "exam7",
+    "frage": "Was sind häufige Ursachen für die Entstehung eines Angstproblems?",
+    "optionen": [
+      "Schlechte Erfahrungen, besonders, wenn sie in der Welpenzeit stattgefunden haben.",
+      "Eine stabile Bindung zwischen Hund und Besitzer.",
+      "Ein Leben in einer Familie mit 2 Kindern.",
+      "Regelmäßiges Training in einer guten Hundeschule mit dem Ziel des Ablegens des Hundeführerscheines."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 14,
+    "datei": "exam7",
+    "frage": "Warum zerstören manche Hunde Teile der Wohnung, wenn sie alleine zu Hause bleiben müssen?",
+    "optionen": [
+      "Das machen nur besonders ordentliche Hunde, sie wollen aufräumen.",
+      "Sie wollen sich am Besitzer rächen, denn am liebsten wären sie mitgegangen.",
+      "Solche Hunde leiden häufig unter so genannter Trennungsangst.",
+      "Der Hund hatte vermutlich Hunger."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 15,
+    "datei": "exam7",
+    "frage": "Es kommt relativ häufig vor, dass Hunde Kinder im Gesicht verletzen. Warum?",
+    "optionen": [
+      "Das Gesicht des Kindes ist häufig ungefähr auf Höhe der Hundeschnauze.",
+      "Kinder umarmen Hunde gerne und geben ihnen Küsse. Manche Hunde versuchen zurückzuküssen und schnappen dabei aus Versehen zu.",
+      "Die Gesichtsverletzungen entstehen meist nicht durch Bisse, sondern wenn die Kinder angesprungen werden und dabei hinfallen.",
+      "Hunde verletzen unbeabsichtigt gelegentlich das Gesicht eines Kindes, wenn sie über das „Lefzenlecken“ Beschwichtigung signalisieren wollen."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 16,
+    "datei": "exam7",
+    "frage": "Ihr Hund schüttelt seit Tagen ständig den Kopf. Was sollten Sie tun?",
+    "optionen": [
+      "Der Hund hat Schmutz in den Ohren, Sie sprühen ihm mit reichlich Seifenlösung die Ohren aus.",
+      "Der Hund könnte eine Ohrenentzündung haben, Sie konsultieren Ihren Tierarzt.",
+      "Der Hund ist mit etwas unzufrieden und tut so seinen Unwillen kund. Sie überprüfen, ob er genug Futter bekommt.",
+      "Kopfschütteln gehört zum Spielaufforderungsverhalten, Sie spielen mehr mit ihm."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 17,
+    "datei": "exam7",
+    "frage": "Gegen welche Krankheiten sollte Ihr Hund mindestens geimpft werden?",
+    "optionen": [
+      "Tollwut, Staupe und Parvovirose.",
+      "Leukose und Hunde - AIDS.",
+      "Borelliose und Zwingerhusten.",
+      "Tetanus."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 18,
+    "datei": "exam7",
+    "frage": "Welche Auswirkung kann häufige und lange Zwingerhaltung auf die Wesensentwicklung eines Welpen haben?",
+    "optionen": [
+      "So kann der Hund gut lernen, alleine zu bleiben.",
+      "Die Hunde können Defizite im Sozialverhalten gegenüber Menschen und Artgenossen zeigen.",
+      "Die Hunde können aggressiv werden und viel bellen.",
+      "Auswirkungen auf die Wesensentwicklung sind wissenschaftlich nicht nachgewiesen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 19,
+    "datei": "exam7",
+    "frage": "Wie alt kann ein Hund werden?",
+    "optionen": [
+      "Ca.7 Jahre.",
+      "Kleine Rassen 3-5 Jahre, große Rassen meistens 16 Jahre.",
+      "In Abhängigkeit von Größe und Gewicht der jeweiligen Rasse etwa 8 - 16 Jahre.",
+      "25 - 30 Jahre, wenn keine gefährlichen Krankheiten auftreten."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 20,
+    "datei": "exam7",
+    "frage": "Wie wird Tollwut übertragen?",
+    "optionen": [
+      "Durch Körperkontakt mit einem tollwuterkrankten Tier.",
+      "Wenn Speichel eines tollwuterkrankten Tieres in die Blutbahn kommt, z.B. durch einen Biss.",
+      "Durch das Anfassen von Fuchskot.",
+      "Mücken stellen unter anderem eine gefährliche Infektionsquelle für Tollwut dar."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 21,
+    "datei": "exam7",
+    "frage": "Unter welchen Umständen sollte man davon absehen sich einen Hund anzuschaffen?",
+    "optionen": [
+      "Bei Berufstätigkeit, wenn der Hund mehr als sechs Stunden täglich alleine sein müsste.",
+      "Wenn man einen alten Hund zu Hause hat, das würde schief gehen.",
+      "Wenn man keinen Garten hat.",
+      "Wenn man kleine Kinder zu Hause hat."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 22,
+    "datei": "exam7",
+    "frage": "Welcher der folgenden Sätze ist nicht zutreffend?",
+    "optionen": [
+      "Der Hund besitzt mehr Riechzellen als der Mensch.",
+      "In der Haut des Hundes befinden sich Tast-, Temperatur- und Schmerzsinneszellen.",
+      "Der Hund sieht schärfer als der Mensch.",
+      "Hunde sind Bewegungsseher."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 23,
+    "datei": "exam7",
+    "frage": "Die zuständige Behörde kann einen Hund als gefährlich einstufen, wenn ...",
+    "optionen": [
+      "er ständig sehr stark an der Leine zieht.",
+      "er eine fremde Hündin ohne Erlaubnis des Besitzers gedeckt hat.",
+      "er ständig bellt.",
+      "er über das natürliche Maß hinausgehende Aggressivität zeigt."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 24,
+    "datei": "exam7",
+    "frage": "Muss ein Hund in Niedersachsen gekennzeichnet werden?",
+    "optionen": [
+      "Niemand kann vorschreiben, dass ich meinen Hund kennzeichnen muss.",
+      "Ja, ein Hund der älter als 6 Monate ist, muss durch ein elektronisches Kennzeichen mit einer Kennnummer gekennzeichnet werden.",
+      "Nein, es ist ausreichend, wenn der Hund seine Steuermarke trägt.",
+      "Ja, ein Hund der älter als 6 Monate ist, muss durch ein elektronisches Kennzeichen mit einer Kennnummer oder eine Tätowierung gekennzeichnet werden."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 25,
+    "datei": "exam7",
+    "frage": "Welche Personen, die mit einem Hund spazieren gehen, müssen eine Sachkundeprüfung abgelegt haben?",
+    "optionen": [
+      "Alle volljährigen Personen, die einen Hund führen, müssen die Sachkundeprüfung abgelegt haben.",
+      "Alle minderjährigen Personen müssen mindestens die theoretische Sachkundeprüfung abgelegt haben.",
+      "Nur der Halter muss die Sachkunde nachweisen können.",
+      "Alle Personen, die den Hund führen. Allerdings ist die praktische Sachkundeprüfung ausreichend."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 26,
+    "datei": "exam7",
+    "frage": "Mit welchem Hund muss ein Wesenstest abgelegt werden?",
+    "optionen": [
+      "Ein Wesenstest ist vorzulegen, um einen Hund der sogenannten „Kampfhundrassen“ halten zu dürfen.",
+      "Ein Wesenstest ist vorzulegen, um einen „großen“ Hund (über 40 cm Schulterhöhe bzw. über 20 kg Körpergewicht) halten zu dürfen.",
+      "Ein Wesenstest ist vorzulegen mit jedem Hund, der einen Menschen gebissen hat.",
+      "Ein Wesenstest ist vorzulegen, um einen von der Behörde für „gefährlich“ erklärten Hund halten zu dürfen."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 27,
+    "datei": "exam7",
+    "frage": "Darf ein Hund ohne Aufsicht in einem Fahrzeug verbleiben?",
+    "optionen": [
+      "Nein, das ist laut Tierschutz-Hundeverordnung nicht erlaubt.",
+      "Ja, wenn der Hund das gewohnt ist, stellt das kein Problem dar.",
+      "Ja, aber nicht länger als eine Stunde.",
+      "Ja, aber nur, wenn die Betreuungsperson für ausreichende Frischluft und angemessene Lufttemperaturen sorgt."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 28,
+    "datei": "exam7",
+    "frage": "Ist es ratsam, einen Rassehund zu kaufen oder lieber einen Mischling?",
+    "optionen": [
+      "Lieber einen Rassehund, sie sind edler und wertvoller.",
+      "Lieber ein Mischlingstier, diese sind gelehriger.",
+      "Man sollte den Hund kaufen, der am besten zur Person passt, egal ob Rasse- oder Mischlingstier.",
+      "Lieber ein Mischlingstier, aber nur wenn beide Elternteile des Hundes reinrassig sind."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 29,
+    "datei": "exam7",
+    "frage": "Sind alle Hunde gleich oder gibt es rassetypische Eigenschaften?",
+    "optionen": [
+      "Alle Hunde sind gleich.",
+      "Je nach Rasse weisen die Hunde unterschiedliche Veranlagungen auf.",
+      "Verschiedene Rassen unterscheiden sich nur durch ihr äußeres Erscheinungsbild.",
+      "Rassetypische Eigenschaften gibt es nicht, aber anhand der Größe kann man eine Einteilung in „kinderfreundlich“, „gefährlich“, „leicht zu erziehen“ etc. treffen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 30,
+    "datei": "exam7",
+    "frage": "Ein fremder Hund kommt knurrend und bellend auf Sie zu. Wie verhalten Sie sich ?",
+    "optionen": [
+      "Sie drehen sich um und rennen weg.",
+      "Sie starren dem Hund in die Augen, um ihn abzuschrecken.",
+      "Sie wenden sich ruhig ab und schauen dem Hund nicht in die Augen.",
+      "Sie drohen dem Hund mit erhobenen Armen."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 31,
+    "datei": "exam7",
+    "frage": "Ist es Spiel, wenn eine Gruppe von Hunden einem unsicheren Hund hinterher rennt und ihn in die Enge drängt?",
+    "optionen": [
+      "Nein, das nennt man Beuteaggression.",
+      "Nein, das könnte man als Mobbing bezeichnen.",
+      "Nein, es handelt sich um einen so genannten Kommentkampf.",
+      "Ja, das ist eine typische Situation im Spiel."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 32,
+    "datei": "exam7",
+    "frage": "Was tut man, wenn zwei Hunde sich beißen?",
+    "optionen": [
+      "Man geht dazwischen und versucht die Hunde an den Halsbändern zu ziehen.",
+      "Man versucht Wasser auf die Hunde zu schütten, damit sie kurz aufhören und dann getrennt werden können.",
+      "Man sollte zuerst an den Schutz der Menschen denken und nicht unüberlegt und panisch dazwischen gehen.",
+      "Es ist besser, die Hunde unverzüglich zu trennen, ohne Rücksicht auf Verletzungen der helfenden Personen."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 33,
+    "datei": "exam7",
+    "frage": "Ihr Hund begegnet freilaufend einem anderen freilaufenden Hund, der seinen Schwanz einklemmt und Blickkontakt zu Ihrem Hund vermeidet. Welche der Aussagen trifft auf dieses Verhalten zu?",
+    "optionen": [
+      "Der andere Hund zeigt sich Ihrem Hund gegenüber unterwürfig.",
+      "Ihr Hund hat den anderen Hund gerade zum Spiel aufgefordert.",
+      "Ihr Hund ist sehr dominant.",
+      "Es hat keine Bedeutung."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 34,
+    "datei": "exam7",
+    "frage": "Sie gehen mit Ihrem 10 Wochen alten Welpen im Park spazieren und treffen einen anderen Spaziergänger mit seinem Hund. Genießt Ihr Welpe \"Welpenschutz\"?",
+    "optionen": [
+      "Ja, bis zur Geschlechtsreife haben junge Hunde generell bei den erwachsenen Hunden Narrenfreiheit.",
+      "Nein, einen generellen Welpenschutz gibt es nicht.",
+      "Der Welpe genießt generell Welpenschutz bei den erwachsenen Hunden, wenn er nicht an der Leine geführt wird.",
+      "Der Welpe genießt generell nur bei einem erwachsenen Hund des anderen Geschlechts Welpenschutz."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 35,
+    "datei": "exam7",
+    "frage": "Nennen Sie typische Signale, an denen man ängstlich-unterwürfiges Verhalten erkennen kann.",
+    "optionen": [
+      "Blickkontakt halten.",
+      "Sich klein machen und ducken.",
+      "Ohren aufstellen und wedeln.",
+      "Zum Spielen auffordern."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 1,
+    "datei": "exam8",
+    "frage": "Ab welchem Alter sollte man mit dem Welpen Übungen beginnen?",
+    "optionen": [
+      "Das Alter ist egal. Wichtig ist, dass der Hund vorher ca. drei Wochen Zeit hatte sich bei seiner neuen Familie einzuleben.",
+      "Man kann sofort mit einfachen Übungen anfangen. Wichtig ist, dass er keine Angst hat und nicht zu aufgeregt ist.",
+      "Gehorsamstraining sollte man nicht vor sechs Monaten beginnen, denn ein Welpe ist noch unreif.",
+      "Die einzige Übung, die man mit einem Welpen machen sollte, ist das Training der Stubenreinheit. Für alles andere ist der Hund noch zu jung."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 2,
+    "datei": "exam8",
+    "frage": "Plötzlich kommt auf dem Spaziergang ein fremder Hund und knurrt den eigenen - frei laufenden - an. Wie sollte man sich in dieser Situation verhalten?",
+    "optionen": [
+      "Ich nehme meinen Hund schnell hoch, damit er nicht gebissen wird.",
+      "Ich stelle mich schützend vor meinen Hund, bereit notfalls nach dem anderen Hund zu schlagen, wenn dieser noch näher kommt.",
+      "Ich wende mich ab und gehe weg und rufe meinen Hund zu mir, damit er mir folgen kann.",
+      "Ich bleibe stehen. Die Hunde werden diese Situation vermutlich in einer Rauferei klären. Das ist normales Hundeverhalten und ich muss ihnen die nötige Zeit dazu geben."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 3,
+    "datei": "exam8",
+    "frage": "Ist die dauerhafte Anbindehaltung eines Hundes in Deutschland grundsätzlich erlaubt?",
+    "optionen": [
+      "Ja, es gibt diesbezüglich keine besonderen Bestimmungen.",
+      "Ja, aber die Anbindevorrichtung muss an Größe und Gewicht des Hundes angepasst sein.",
+      "Ja, aber die Anbindevorrichtung muss mindestens einen Meter lang sein.",
+      "Ja, an einer speziellen Laufleinenvorrichtung dürfen die Hunde angebunden gehalten werden."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 4,
+    "datei": "exam8",
+    "frage": "Was muss man bei Übungen mit einem Welpen beachten?",
+    "optionen": [
+      "Man sollte stets konsequent und streng mit ihm umgehen, so ist das in der Natur auch.",
+      "Man sollte täglich mindestens dreimal eine Stunde üben, sonst lernt er nicht.",
+      "Auch bei einem Welpen muss man schon mit mäßigem Druck und Strenge arbeiten, damit er sich gar nicht erst Marotten angewöhnt.",
+      "Übungen sollten spielerisch aufgebaut werden, denn so lernt der Welpe in einer stressfreien Übungsatmosphäre."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 5,
+    "datei": "exam8",
+    "frage": "Was ist geeignet, um die Sicherheit des jungen Hundes zu fördern?",
+    "optionen": [
+      "Wenig Kontakt zu fremden Menschen.",
+      "Kein Kontakt zu anderen Tieren.",
+      "Ein angemessenes Angebot möglichst vieler verschiedener Umweltreize.",
+      "Möglichst große Isolation, damit er erst einmal die nötige „Reife“ entwickeln kann."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 6,
+    "datei": "exam8",
+    "frage": "Wie häufig und wie lange sollte man mit einem Hund üben?",
+    "optionen": [
+      "Einmal am Tag eine Stunde lang.",
+      "So häufig wie es geht, aber immer nur kurz, dann kann sich der Hund am besten konzentrieren.",
+      "Es ist besonders wichtig, dass man täglich immer zur selben Zeit übt. Wie lange man übt ist abhängig vom Trainingsstand des Hundes.",
+      "Zwei kurze Übungen auf jedem Spaziergang sind absolut ausreichend, sonst wird der Hund überfordert."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 7,
+    "datei": "exam8",
+    "frage": "Ist der Einsatz von Elektroreizgeräten für die Hundeerziehung sinnvoll?",
+    "optionen": [
+      "Ja, denn es ist eine einfache und schnelle Methode, die sehr erfolgreich in der Erziehung eingesetzt werden kann.",
+      "Ja, weil der Hund dann weiß, dass er nicht machen kann, was er will.",
+      "Nein, die Gefahr von Fehlverknüpfungen und Angstverhalten als Folge ist zu groß.",
+      "Nein, denn die meisten Hunde reagieren gar nicht auf den Stromimpuls."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 8,
+    "datei": "exam8",
+    "frage": "Der „Nackengriff“ mit Schütteln des Hundes im Genick ...",
+    "optionen": [
+      "...ist artgerecht.",
+      "...ist eine völlig ungeeignete \"Strafmaßnahme\".",
+      "...empfindet ein Hund als Spiel.",
+      "...ist als \"Strafmaßnahme\" sinnvoll."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 9,
+    "datei": "exam8",
+    "frage": "Ihr eigener Hund knurrt Sie seit einigen Tagen immer an, wenn Sie ihn auf dem Rücken streicheln. Was tun Sie?",
+    "optionen": [
+      "Sie suchen einen Tierarzt auf und lassen Ihren Hund untersuchen.",
+      "Sie streicheln den Hund nicht mehr auf dem Rücken.",
+      "Sie schimpfen laut mit ihm.",
+      "Sie streicheln ihn nur an diesen Stellen, um ihn zu provozieren."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 10,
+    "datei": "exam8",
+    "frage": "Können im Zusammenhang mit Strafe Probleme auftreten?",
+    "optionen": [
+      "Ja, der Hund kann Angst vor dem Besitzer bekommen.",
+      "Ja, aber nur bei Hunden, die grundsätzlich aggressiv gegenüber Menschen sind.",
+      "Nein, denn selbst wenn man den Hund im falschen Moment bestraft, kann er immer die Verbindung zwischen Strafe und unerwünschtem Verhalten herstellen.",
+      "Nein, man braucht keine Probleme zu erwarten, denn Strafe ist etwas, was der Hund immer versteht."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 11,
+    "datei": "exam8",
+    "frage": "Wie lange muss ein Hund täglich spazieren geführt werden?",
+    "optionen": [
+      "Höchstens 1 Stunde.",
+      "Mindestens 3 Stunden.",
+      "Der Hund wird zur Probe an einem Tag solange bewegt, bis er völlig erschöpft ist. Von der dazu gebrauchten Zeit zieht man 30 Minuten ab. Dies ist die einzuhaltende Spaziergehzeit.",
+      "Das ist abhängig von Alter, Rasse, Kondition und Gesundheitszustand des Tieres."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 12,
+    "datei": "exam8",
+    "frage": "Ihr Kind wünscht sich zu Weihnachten einen Hund. Wie entscheiden Sie sich?",
+    "optionen": [
+      "Selbstverständlich gebe ich dem Wunsch meines Kindes nach einem Hund nach.",
+      "Kinder unter 16 Jahren können noch nicht mit Hunden umgehen. Der Kauf muss warten.",
+      "Wir suchen uns im Internet einen kleinen Hund aus. Kleine Hunderassen sind kinderlieb.",
+      "In der Familie sollte Einigkeit darüber bestehen, ob ein Hund gewünscht ist. Wissen über Hundehaltung und -erziehung sollte unbedingt vorher erworben werden."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 13,
+    "datei": "exam8",
+    "frage": "Sie haben bereits eine Katze und wollen sich einen Hund dazu kaufen. Wird das funktionieren?",
+    "optionen": [
+      "Nein, denn Hund und Katze verstehen sich grundsätzlich nicht.",
+      "Wenn Sie einen gut sozialisierten Hundewelpen kaufen, der auch schon Katzen kennengelernt hat, haben Sie gute Chancen auf ein harmonisches Zusammenleben.",
+      "Wenn die Katze die Erste im Haushalt ist, wird sie sich immer durchsetzen. Sie können bedenkenlos auch einen älteren Hund kaufen.",
+      "Das funktioniert nur, wenn die Katze schon sehr alt ist und sich nicht mehr so gut zur Wehr setzen kann."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 14,
+    "datei": "exam8",
+    "frage": "Sie haben sich einen Welpen vom Züchter geholt. Was ist nun vor allem in den nächsten Wochen sehr wichtig?",
+    "optionen": [
+      "Sie sollten den Welpen möglichst von lauten, unbekannten Geräuschen fernhalten, damit er sich nicht erschreckt.",
+      "Der Welpe sollte sich mit verschiedenen Menschen und Hunden auseinandersetzen sowie die Gegenstände und Geräusche seiner Umwelt kennenlernen.",
+      "Der Welpe bleibt erst einmal mindestens 4 Wochen zum Eingewöhnen im Haus und Garten.",
+      "Wichtig ist, dass möglichst unterschiedliche Menschen in großer Zahl kommen: kleine, große, junge und alte Männer wie Frauen,"
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 15,
+    "datei": "exam8",
+    "frage": "Welche der hier genannten Maßnahmen sind bei der Sauberkeitserziehung sinnvoll?",
+    "optionen": [
+      "Wenn der Welpe aufwacht, gehe ich mit ihm raus.",
+      "Wenn ich ihn dabei erwische, wie er in die Wohnung pinkelt, schüttele ich ihn am Nackenfell und schmeiße ihn raus.",
+      "Ich stupse seine Nase in das Pippi auf dem Teppich, damit er weiß, dass er das nicht darf!",
+      "Ich passe auf, dass er nicht zu viel trinkt."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 16,
+    "datei": "exam8",
+    "frage": "Welcher der folgenden Sätze ist nicht zutreffend?",
+    "optionen": [
+      "Der Hund besitzt mehr Riechzellen als der Mensch.",
+      "In der Haut des Hundes befinden sich Tast-, Temperatur- und Schmerzsinneszellen.",
+      "Der Hund sieht schärfer als der Mensch.",
+      "Hunde sind Bewegungsseher."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 17,
+    "datei": "exam8",
+    "frage": "Warum sollte ein Hund durch Mikrochip gekennzeichnet sein?",
+    "optionen": [
+      "Nur so dürfen Züchter aller Art ihre Welpen abgeben.",
+      "Nur reinrassige Hunde benötigen laut Tierzuchtgesetz eine Kennzeichnung.",
+      "Weil es ermöglicht, einen Hund zu identifizieren und seinem Besitzer zuzuordnen.",
+      "Um ihn nicht mit anderen Hunden zu verwechseln."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 18,
+    "datei": "exam8",
+    "frage": "Ab wann kann man mit einem Welpen eine Welpenspielgruppe besuchen?",
+    "optionen": [
+      "So früh wie möglich. Je nach Ausrichtung der Gruppe schon ab der achten Woche.",
+      "Ab dem fünften Lebensmonat.",
+      "Gar nicht, weil langes oder raues Welpenspiel den Gelenken schadet.",
+      "Wenn der Welpe mit mindestens einem anderen Hund täglichen Kontakt hat, gar nicht, weil dieser Kontakt dem Hund für eine optimale Entwicklung reicht."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 19,
+    "datei": "exam8",
+    "frage": "Ist es in Deutschland erlaubt, Hunde einzuschläfern?",
+    "optionen": [
+      "Nein, das ist in jedem Fall illegal.",
+      "Ja, aber nur wenn erhebliche Leiden und Schmerzen zu vermuten sind und keine Möglichkeit der Behandlung besteht.",
+      "Ja, da Tiere als Sachwerte zählen, ist das ohne Einschränkung möglich.",
+      "Ja, wenn der Besitzer das Tier nicht mehr halten kann, zum Beispiel wegen eines Umzugs oder einer Allergie und die Tötung tierschutzgerecht erfolgt."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 20,
+    "datei": "exam8",
+    "frage": "Welche Vorgaben für die Sachkunde der Hundehalter treffen zu?",
+    "optionen": [
+      "Die theoretische Sachkundeprüfung muss abgelegt werden, wenn der Hund durch Beißunfälle auffällig geworden ist.",
+      "Jeder, der bereits einen Hund hatte, ist sachkundig.",
+      "Die theoretische Sachkundeprüfung ist nach Aufnahme der Hundehaltung abzulegen.",
+      "Mit einem „gefährlichen“ Hund muss die praktische Prüfung erneut abgelegt werden."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 21,
+    "datei": "exam8",
+    "frage": "Muss ein Hund in Niedersachsen gekennzeichnet werden?",
+    "optionen": [
+      "Niemand kann vorschreiben, dass ich meinen Hund kennzeichnen muss.",
+      "Ja, ein Hund der älter als 6 Monate ist, muss durch ein elektronisches Kennzeichen mit einer Kennnummer gekennzeichnet werden.",
+      "Nein, es ist ausreichend, wenn der Hund seine Steuermarke trägt.",
+      "Ja, ein Hund der älter als 6 Monate ist, muss durch ein elektronisches Kennzeichen mit einer Kennnummer oder eine Tätowierung gekennzeichnet werden."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 22,
+    "datei": "exam8",
+    "frage": "Gibt es spezielle gesetzliche Regelungen, die bei der Zucht von Hunden zu beachten sind?",
+    "optionen": [
+      "Ja, es gibt tierschutzrechtliche Regelungen.",
+      "Ja, die Zucht von Rassehunden wird im Tierzuchtgesetz geregelt.",
+      "Nein, das Züchten unterliegt keinerlei gesetzlichen Bestimmungen.",
+      "Ja, die Zucht von sogenannten „Kampfhunden“ ist in Niedersachsen verboten."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 23,
+    "datei": "exam8",
+    "frage": "Was folgt, wenn ein Hund einen Menschen gebissen hat und dies angezeigt wurde?",
+    "optionen": [
+      "Der Hund wird von der zuständigen Behörde überprüft und es werden voraussichtlich Maßnahmen angeordnet.",
+      "Der Hund wird dem Halter fortgenommen und voraussichtlich eingeschläfert.",
+      "Der Hundehalter muss die Sachkundeprüfung wiederholen.",
+      "Die Behörde prüft, ob eine anderweitige Unterbringung des Hundes sinnvoll wäre."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 24,
+    "datei": "exam8",
+    "frage": "Darf ein Hund ohne Aufsicht in einem Fahrzeug verbleiben?",
+    "optionen": [
+      "Nein, das ist laut Tierschutz-Hundeverordnung nicht erlaubt.",
+      "Ja, wenn der Hund das gewohnt ist, stellt das kein Problem dar.",
+      "Ja, aber nicht länger als eine Stunde.",
+      "Ja, aber nur, wenn die Betreuungsperson für ausreichende Frischluft und angemessene Lufttemperaturen sorgt."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 25,
+    "datei": "exam8",
+    "frage": "Sind unsere heutigen Hunde immer noch Jäger?",
+    "optionen": [
+      "Ja, rassebedingt in unterschiedlicher Ausprägung.",
+      "Nur, wenn man sie zur Jagd ausgebildet hat.",
+      "Nein, Jagdverhalten ist eine krankhafte Verhaltensstörung.",
+      "Nein, man konnte das Jagdverhalten durch Zucht völlig eliminieren."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 26,
+    "datei": "exam8",
+    "frage": "Wie lange sollten die Welpen im Allgemeinen bei der Mutterhündin bleiben?",
+    "optionen": [
+      "4 - 6 Wochen.",
+      "8 - 10 Wochen.",
+      "14 - 16 Wochen.",
+      "16 - 18 Wochen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 27,
+    "datei": "exam8",
+    "frage": "Sie möchten einen Hund vom Züchter holen. Für welchen der folgenden Züchter sollten Sie sich entscheiden?",
+    "optionen": [
+      "Abgeschiedene Zwinger in ruhiger Lage auf dem Land.",
+      "Es gibt viele verschiedene Rassen zur Auswahl.",
+      "Die Welpen werden Ihnen gebracht, damit Sie keine Krankheit in das Rudel einschleppen können.",
+      "Hunde leben mit Familie im Haus mit Garten, nur ein Wurf ist vorhanden."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 28,
+    "datei": "exam8",
+    "frage": "Welche Dinge sprechen gegen den Erwerb eines Welpen aus dieser Quelle?",
+    "optionen": [
+      "Die Welpen sind ängstlich, bellen und verstecken sich.",
+      "Die Hunde haben keine Papiere.",
+      "Die Hunde sind schmutzig, weil sie im Dreck spielen.",
+      "Die Welpen springen einen Menschen an."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 29,
+    "datei": "exam8",
+    "frage": "Welche der folgenden Aussagen trifft zu?",
+    "optionen": [
+      "Alle Hunderassen werden kinderlieb geboren.",
+      "Welpen müssen frühzeitig auf Kinder sozialisiert werden.",
+      "Bestimmte Hunderassen sind kinderlieb, z.B. Labrador und Retriever",
+      "Jack Russel Terrier sind aufgrund ihrer kleinen Größe für Kinder optimal."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 30,
+    "datei": "exam8",
+    "frage": "Ich beuge mich über einen Hund und möchte ihn streicheln. Er duckt sich und knurrt. Ich mache mich klein und strecke ihm meine Hand entgegen, damit er daran schnüffeln kann. In diesem Moment schnappt er nach mir. Was könnte der Grund dafür sein?",
+    "optionen": [
+      "Ein Hund, der so reagiert, muss früher geschlagen worden sein.",
+      "Der Hund hat die Geste des Handausstreckens als Bedrohung empfunden.",
+      "Der Hund ist grundsätzlich verhaltensgestört.",
+      "Es ist normal, dass Hunde Gegner attackieren, die schwächer sind. Dadurch, dass man sich klein gemacht hat, hat man dem Hund signalisiert, dass man schwächer ist als er."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 31,
+    "datei": "exam8",
+    "frage": "Worauf ist zu achten, wenn Hunde mit Kindern zusammen sind?",
+    "optionen": [
+      "Wenn es sich um einen kinderlieben Hund handelt, muss man nichts weiter beachten.",
+      "Wenn ein Hund ein Kind anknurrt, muss man ihn dafür bestrafen.",
+      "Es muss immer ein Erwachsener den Umgang zwischen Hund und Kind unter Beobachtung haben.",
+      "Der Hund muss schnell lernen, dass Kinder dem Hund überall hin folgen dürfen."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 32,
+    "datei": "exam8",
+    "frage": "Ihr zehnjähriges Kind hat Freunde eingeladen, sie wollen mit Ihrem Hund, der durchaus folgsam ist, gemeinsam spazieren gehen. Erlauben Sie es?",
+    "optionen": [
+      "Nur in Begleitung eines Erwachsenen.",
+      "Da der Hund gut folgt, dürfen die Kinder mit ihm gehen.",
+      "Nur, wenn Ihr Kind verspricht, dass jeder ihn mal führen darf.",
+      "Kinder in dem Alter können gut Entscheidungen in eventuellen Konfliktsituationen fällen und den Hund sicher führen."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 33,
+    "datei": "exam8",
+    "frage": "Ein fremder Hund steht in gespannter Körperhaltung mit erhobenem Kopf und erhobener Rute vor Ihnen. Was könnte das bedeuten?",
+    "optionen": [
+      "Der Hund imponiert oder er droht.",
+      "Der Hund will mit Ihnen spielen.",
+      "Der Hund bettelt um Futter.",
+      "Diese Haltung hat nichts zu bedeuten."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 34,
+    "datei": "exam8",
+    "frage": "Was bedeutet es, wenn ein Hund einem anderen den Kopf auf den Rücken legt?",
+    "optionen": [
+      "Er ist unterwürfig.",
+      "Er macht eine Spielaufforderung.",
+      "Er ist müde.",
+      "Es ist eine Imponiergeste."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 35,
+    "datei": "exam8",
+    "frage": "Welche Spiele mit dem Hund sind auch für Kinder geeignet?",
+    "optionen": [
+      "Zerren am Seil.",
+      "Inliner- oder Radfahren.",
+      "Suchspiele.",
+      "Rauf- und Jagdspiele."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 1,
+    "datei": "exam9",
+    "frage": "Ist es ein Zeichen von Aggression, wenn ein Hund auf dem Spaziergang zu einer fremden Person hinrennt und diese unvermittelt anspringt?",
+    "optionen": [
+      "Nicht unbedingt, aber es ist ein Verhalten, das man dem Hund frühzeitig abgewöhnen sollte.",
+      "Ja, Anspringen ist ein aggressives Verhalten.",
+      "Nein, das Anspringen ist als Spielaufforderung zu verstehen.",
+      "Nein, es ist ein Zeichen großer Zuneigung."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 2,
+    "datei": "exam9",
+    "frage": "Wie reagieren Sie am besten, wenn Ihr Hund ängstliches Verhalten beim Anblick eines Gegenstandes zeigt?",
+    "optionen": [
+      "Man sollte den Hund beruhigen und ihm erklären, dass er keinen Grund hat, sich vor diesem Gegenstand zu fürchten.",
+      "Man sollte den Hund für seine Angst bestrafen.",
+      "Man sollte die Angst des Hundes in diesem Augenblick ignorieren und weitergehen.",
+      "Man geht am besten näher mit dem Hund ran und hält die Nase an den Gegenstand, bis er sich nicht mehr fürchtet."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 3,
+    "datei": "exam9",
+    "frage": "Warum reagieren viele Hunde an der Leine aggressiver?",
+    "optionen": [
+      "Hunde an der Leine sind mutiger.",
+      "Hunde können sich an der Leine nicht frei bewegen und ausweichen und fühlen sich schneller bedroht.",
+      "Hunde sehen in der Leine ein Rudelmitglied.",
+      "Hunde ärgern sich darüber, dass sie angeleint sind und übertragen ihre Wut auf den anderen Hund."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 4,
+    "datei": "exam9",
+    "frage": "Welche Erfahrungen sind für ein reibungsloses Zusammenleben in der menschlichen Gesellschaft für einen Welpen wichtig?",
+    "optionen": [
+      "Er sollte in positiven Begegnungen viele verschiedene Menschen (von Babys bis zu alten Menschen) kennen lernen.",
+      "Welpen müssen Kontakt mit Katzen haben, damit sie Katzen später nicht jagen.",
+      "Welpen sollten möglichst viel im heimischen Bereich gehalten werden, damit sie nicht überfordert werden.",
+      "Aufenthalte im Zwinger, damit der Welpe lernen kann auch einmal alleine zu bleiben."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 5,
+    "datei": "exam9",
+    "frage": "Darf ich meinen Hund im Wald ohne Leine laufen lassen?",
+    "optionen": [
+      "Ja, nur nicht in der sogenannten Brut- und Setzzeit.",
+      "Ja, wenn mein Hund nicht jagt, darf ich ihn auch in der Brut- und Setzzeit ohne Leine laufen lassen.",
+      "Ja, sofern landesweite oder kommunale Regelungen keine Leinenpflicht vorschreiben.",
+      "Nein, im Wald sollte der Hund immer angeleint werden."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 6,
+    "datei": "exam9",
+    "frage": "Sie gehen mit Ihrem Hund unangeleint spazieren und es kommt Ihnen eine Gruppe Kinder entgegen gerannt. Was tun Sie?",
+    "optionen": [
+      "Sie leinen Ihren Hund an.",
+      "Wenn Ihr Hund Kinder nicht beißt, können Sie ihn laufen lassen.",
+      "Ihr Hund hat einen relativ guten Gehorsam. Sie können ihn laufen lassen.",
+      "Sie rufen den Kindern zu, dass diese stehen zubleiben haben, da sonst bei dem Hund ein Jagdverhalten auslösbar wäre."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 7,
+    "datei": "exam9",
+    "frage": "Gibt es Nachteile, wenn man mehr als einen Hund hält?",
+    "optionen": [
+      "Ja, man muss doppelt so oft spazieren gehen.",
+      "Ja, man muss zwei Sachkundeprüfungen ablegen.",
+      "Ja, man muss doppelte Kosten für Futter, Tierarzt, Hundesteuer, Versicherung, Ausstattung usw. tragen.",
+      "Ja, die Hunde streiten sich oft ums Futter."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 8,
+    "datei": "exam9",
+    "frage": "Welche rechtlichen Vorschriften befassen sich ausschließlich mit der Haltung von Hunden?",
+    "optionen": [
+      "Tollwutverordnung.",
+      "Tierschutz-Hunde-Verordnung.",
+      "Tierschutzgesetz.",
+      "Tierschutz-Nutztierhaltungsverordnung."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 9,
+    "datei": "exam9",
+    "frage": "Welche Aussagen treffen auf das Kupieren von Ohren und Rute in Deutschland laut Tierschutzgesetz zu?",
+    "optionen": [
+      "Es ist nicht verboten, ein Unterlassen wird aber empfohlen.",
+      "Es ist in Ausnahmefällen aus medizinischen Gründen erlaubt.",
+      "Das Kupieren ist nur noch bei bestimmten Rassehunden erlaubt.",
+      "Das Kupieren der Ohren ist verboten, das der Rute erlaubt."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 10,
+    "datei": "exam9",
+    "frage": "Stimmt es, dass man älteren Hunden nichts mehr beibringen kann?",
+    "optionen": [
+      "Ja, Hunde, die älter als ein Jahr sind, können nichts mehr lernen.",
+      "Ab einem Alter von ca. 5 Jahren kann ein Hund nichts Neues mehr lernen.",
+      "Nein, aber es ist einfacher schon mit einem Welpen zu üben, denn dann gewöhnt sich der Hund nicht erst etwas Falsches an.",
+      "Nein, da ein Welpe noch gar nichts lernen kann, sollte man mit der Erziehung erst beginnen, wenn der Hund ein halbes Jahr alt ist."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 11,
+    "datei": "exam9",
+    "frage": "Wie kann man vermeiden, dass der Hund durch Strafen das Vertrauen in seinen Besitzer verliert?",
+    "optionen": [
+      "Durch Strafen verliert der Hund immer das Vertrauen in seinen Besitzer, daher sollte ganz darauf verzichtet werden.",
+      "Mit einer indirekten Strafe, wie mit der Wasserpistole zu spritzen. Dabei darf der Hund nicht bemerken, woher die Strafe kommt.",
+      "Mit einer indirekten Strafe, wie mit der Wasserpistole zu spritzen. Dabei sollte man gleichzeitig schimpfen, sonst versteht der Hund nicht, woher das Wasser kam.",
+      "Durch Schütteln am Nackenfell und gleichzeitigem Schimpfen."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 12,
+    "datei": "exam9",
+    "frage": "Wie kann man einen Hund loben?",
+    "optionen": [
+      "Man kocht ihm nach einer Übung sein Lieblingsessen.",
+      "Lob ist nicht erforderlich, der Hund weiß, dass er die Aufgabe gelöst hat.",
+      "Man lässt ihn stromern gehen.",
+      "Man gibt ihm Sozialkontakt, Streicheleinheiten oder Leckerlies."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 13,
+    "datei": "exam9",
+    "frage": "Welcher der folgenden Strafmaßnahmen ist sinnvoll?",
+    "optionen": [
+      "Drehen auf den Rücken und gleichzeitiges Festhalten im Halsbereich.",
+      "Schütteln am Nackenfell.",
+      "Nichtbeachten des Hundes.",
+      "Harter Leinenruck."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 14,
+    "datei": "exam9",
+    "frage": "Womit kann man unter den hier angegebenen Möglichkeiten Hunde loben?",
+    "optionen": [
+      "Man verspricht ihnen für den nächsten Tag einen Ausflug.",
+      "Mit Lob und Streicheln, Leckerlies oder einem Spiel.",
+      "Man führt das Training fort, weil der Hund es so gut gemacht hat.",
+      "Man bereitet dem Hund sein Lieblingsfressen zu."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 15,
+    "datei": "exam9",
+    "frage": "Ist es empfehlenswert, dass ein Welpe an professionell geleiteten Welpenspielstunden teilnimmt?",
+    "optionen": [
+      "Ja, aber nur, wenn er allein im Wurf war und keine Gelegenheit hatte, andere Welpen kennen zu lernen.",
+      "Ja, Kontakte mit altersgleichen Hunden unter professioneller Aufsicht sind jederzeit zu empfehlen.",
+      "Nein, der Welpe hatte mit seinen Wurfgeschwistern ausreichend Kontakte.",
+      "Nein, wenn Sie ausreichend Zeit für ihn aufbringen können."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 16,
+    "datei": "exam9",
+    "frage": "Was passiert, wenn man versucht, einen Hund, der gerade Angst hat, mit Worten und durch Streicheln zu beruhigen?",
+    "optionen": [
+      "Der Hund wird sich beruhigen und seine Angst verlieren.",
+      "Der Hund wird darin bestätigt, dass es richtig ist, Angst zu haben.",
+      "Der Hund wird von dem Moment an perfekt gehorchen, weil er sich so verstanden fühlt.",
+      "Der Hund könnte aggressiv reagieren."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 17,
+    "datei": "exam9",
+    "frage": "Dicht neben Ihrem Fahrrad ist ein sichtlich verängstigter Hund angeleint. Wie verhalten Sie sich?",
+    "optionen": [
+      "Ich nähere mich dem Hund, um ihn an einem besser geeigneten Ort anzuleinen.",
+      "Ich schiebe den Hund sanft zur Seite, um an mein Fahrrad zu gelangen.",
+      "Ich warte auf die Rückkehr des Halters, damit er seinen Hund ableinen kann.",
+      "Ich erkläre dem Hund, dass er keine Angst zu haben braucht."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 18,
+    "datei": "exam9",
+    "frage": "Hat es Vorteile, mehr als einen Hund zu halten?",
+    "optionen": [
+      "Ja, denn die Hunde haben dann immer einen Sozialpartner – besonders wenn man berufstätig und mehrere Stunden am Tag außer Haus ist.",
+      "Ja, denn die Hunde werden nicht fettleibig, weil sie den ganzen Tag miteinander spielen.",
+      "Ja, denn bei zwei Hunden im Haus wird nicht mehr eingebrochen.",
+      "Ja, der Hund, der als zweiter hinzukommt, lernt doppelt so schnell, denn er guckt sich alles Wesentliche von dem anderen Hund ab."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 19,
+    "datei": "exam9",
+    "frage": "Sie bemerken im Fell Ihres Hundes kleine, schwarze Krümel und haben auch schon schmale, dunkle, ca. 2mm lange Lebewesen auf ihm laufen sehen. Was bedeutet das?",
+    "optionen": [
+      "Es besteht der Verdacht eines Flohbefalls.",
+      "Diese kleinen Tiere sind meist Grasfliegen, die kein gesundheitliches Problem für den Hund darstellen.",
+      "Der Hund hat sich sicher im Unrat gewälzt; baden Sie ihn mit Shampoo.",
+      "Man sollte den Hund scheren, denn das ist Läusebefall."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 20,
+    "datei": "exam9",
+    "frage": "Wie alt kann ein Hund werden?",
+    "optionen": [
+      "Ca.7 Jahre.",
+      "Kleine Rassen 3-5 Jahre, große Rassen meistens 16 Jahre.",
+      "In Abhängigkeit von Größe und Gewicht der jeweiligen Rasse etwa 8 - 16 Jahre.",
+      "25 - 30 Jahre, wenn keine gefährlichen Krankheiten auftreten."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 21,
+    "datei": "exam9",
+    "frage": "Der Welpe sollte am besten:",
+    "optionen": [
+      "Möglichst wenig Kontakt zur Umwelt bekommen, weil er sonst verunsichert wird.",
+      "Viel Kontakt zu Menschen, Artgenossen und Umweltreizen haben, damit er später in allen Situationen gut zurecht kommt.",
+      "Überwiegend im Zwinger gehalten werden.",
+      "Möglichst wenig Kontakt zu fremden Menschen haben, weil er sich sonst bedroht fühlen könnte."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 22,
+    "datei": "exam9",
+    "frage": "Welche der folgenden Aussagen ist empfehlenswert?",
+    "optionen": [
+      "Das Futter sollte für den Hund immer zugänglich sein.",
+      "Der Hund sollte immer so viel fressen, wie er möchte.",
+      "Die beste Zeit einen Hund zu füttern, ist vor einem ausgiebigen Spaziergang.",
+      "Hunde sollten nicht überfüttert werden."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 23,
+    "datei": "exam9",
+    "frage": "Darf ihr Hund auf den Kinderspielplatz?",
+    "optionen": [
+      "Ja, aufgrund kommunaler Regelungen aber meistens nur an der Leine.",
+      "Ja, wenn der Hund nicht aggressiv ist auch ohne Leine.",
+      "Ja, wenn der Hund relativ gut auf Kommandos hört auch ohne Leine.",
+      "Nein, aufgrund kommunaler Regelungen ist das in der Regel nicht erlaubt."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 24,
+    "datei": "exam9",
+    "frage": "Welche Vorgaben für die Sachkunde der Hundehalter treffen zu?",
+    "optionen": [
+      "Die theoretische Sachkundeprüfung muss abgelegt werden, wenn der Hund durch Beißunfälle auffällig geworden ist.",
+      "Jeder, der bereits einen Hund hatte, ist sachkundig.",
+      "Die theoretische Sachkundeprüfung ist nach Aufnahme der Hundehaltung abzulegen.",
+      "Mit einem „gefährlichen“ Hund muss die praktische Prüfung erneut abgelegt werden."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 25,
+    "datei": "exam9",
+    "frage": "Welche Personen, die mit einem Hund spazieren gehen, müssen eine Sachkundeprüfung abgelegt haben?",
+    "optionen": [
+      "Alle volljährigen Personen, die einen Hund führen, müssen die Sachkundeprüfung abgelegt haben.",
+      "Alle minderjährigen Personen müssen mindestens die theoretische Sachkundeprüfung abgelegt haben.",
+      "Nur der Halter muss die Sachkunde nachweisen können.",
+      "Alle Personen, die den Hund führen. Allerdings ist die praktische Sachkundeprüfung ausreichend."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 26,
+    "datei": "exam9",
+    "frage": "Darf ein Hund ohne Aufsicht in einem Fahrzeug verbleiben?",
+    "optionen": [
+      "Nein, das ist laut Tierschutz-Hundeverordnung nicht erlaubt.",
+      "Ja, wenn der Hund das gewohnt ist, stellt das kein Problem dar.",
+      "Ja, aber nicht länger als eine Stunde.",
+      "Ja, aber nur, wenn die Betreuungsperson für ausreichende Frischluft und angemessene Lufttemperaturen sorgt."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 27,
+    "datei": "exam9",
+    "frage": "Ist es ratsam, einen Rassehund zu kaufen oder lieber einen Mischling?",
+    "optionen": [
+      "Lieber einen Rassehund, sie sind edler und wertvoller.",
+      "Lieber ein Mischlingstier, diese sind gelehriger.",
+      "Man sollte den Hund kaufen, der am besten zur Person passt, egal ob Rasse- oder Mischlingstier.",
+      "Lieber ein Mischlingstier, aber nur wenn beide Elternteile des Hundes reinrassig sind."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 28,
+    "datei": "exam9",
+    "frage": "Gibt es besonders aggressive Hunderassen?",
+    "optionen": [
+      "Große Hunderassen sind aggressiver als kleine Rassen.",
+      "Rassehunde sind nicht aggressiv, das sind nur Mischlinge.",
+      "Jagdhunde oder Staffordshire Bullterrier.",
+      "Es gibt innerhalb jeder Rasse mehr oder weniger aggressive Hunde."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 29,
+    "datei": "exam9",
+    "frage": "Wie verhalten Sie sich, wenn Ihnen ein Jogger entgegenkommt und Ihr Hund frei läuft?",
+    "optionen": [
+      "Ich brauche nichts zu unternehmen, weil mein Hund höchstens zu dem Jogger hinläuft, ihn aber nicht belästigt oder beißt.",
+      "Ich rufe meinen Hund zu mir, leine ihn an und lasse ihn erst wieder los, wenn ich sicher weiß, dass er den Jogger nicht verfolgen wird.",
+      "Ich renne ein Stückchen mit dem Jogger mit. Das lenkt meinen Hund vom Jogger ab, denn er konzentriert sich dann nur auf mich.",
+      "Ich bitte den Jogger möglichst langsam zu laufen, damit er meinen Hund nicht zum Hinterherrennen verleitet."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 30,
+    "datei": "exam9",
+    "frage": "Sie gehen mit Ihrem sechsjährigen Kind im Park spazieren. Ein freilaufender Hund kommt auf Sie zu gerannt. Was tun Sie?",
+    "optionen": [
+      "Wenn er freiläuft, will er sicher spielen. Man kann ihn ruhig anfassen.",
+      "Sie nehmen Ihr Kind auf den Arm und schreien den Hund an.",
+      "Wenn die Möglichkeit besteht, laufen Sie weg und verstecken sich irgendwo.",
+      "Sie nehmen Ihr Kind bei der Hand, wenden sich ab und gehen ruhig weiter."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 31,
+    "datei": "exam9",
+    "frage": "Worauf ist zu achten, wenn Hunde mit Kindern zusammen sind?",
+    "optionen": [
+      "Wenn es sich um einen kinderlieben Hund handelt, muss man nichts weiter beachten.",
+      "Wenn ein Hund ein Kind anknurrt, muss man ihn dafür bestrafen.",
+      "Es muss immer ein Erwachsener den Umgang zwischen Hund und Kind unter Beobachtung haben.",
+      "Der Hund muss schnell lernen, dass Kinder dem Hund überall hin folgen dürfen."
+    ],
+    "richtigeIndex": 2
+  },
+  {
+    "nr": 32,
+    "datei": "exam9",
+    "frage": "Das zehnjährige Nachbarskind bittet Sie, mit Ihrem Hund spazieren gehen zu dürfen. Was tun Sie?",
+    "optionen": [
+      "Sie erlauben es, wenn Ihr Hund schon immer gern mit Kindern gespielt hat.",
+      "Sie erlauben es, weil Sie einen Hund einer kleinen Rasse besitzen.",
+      "Sie erlauben es, weil Sie einen Hund einer größeren Rasse besitzen, der das Kind notfalls auch verteidigen kann.",
+      "Ich trage die Verantwortung. Kinder sollten nur in Begleitung eines Erwachsenen mit einem Hund spazieren gehen."
+    ],
+    "richtigeIndex": 3
+  },
+  {
+    "nr": 33,
+    "datei": "exam9",
+    "frage": "Ein Hund springt einen Passanten an. Ist dieses Verhalten immer als Aggression zu deuten?",
+    "optionen": [
+      "Nein, das Verhalten kommt vom wölfischen Futterbetteln der Welpen gegenüber den anderen Rudelmitgliedern.",
+      "Es kommt auf die jeweilige Motivation des Hundes und auf die Situation an.",
+      "Nein, das ist kein aggressives Verhalten, denn nur dominante Hunde tun das.",
+      "Nein, aggressives Verhalten sieht anders aus. Nur unerzogene Hunde tun das."
+    ],
+    "richtigeIndex": 1
+  },
+  {
+    "nr": 34,
+    "datei": "exam9",
+    "frage": "Ein Welpe oder ein Kind ist einem Hund gegenüber sehr aufdringlich. Welche Verhaltensweisen erwachsener Hunde sind normal und absolut hundetypisch?",
+    "optionen": [
+      "Knurren oder Lefzen kräuseln.",
+      "Der erwachsene Hund versteckt sich.",
+      "Der Hund tut nichts, weil Kinder und Welpen bei erwachsenen Hunden uneingeschränkt Narrenfreiheit haben.",
+      "Umdrehen und ausweichen des erwachsenen Hundes."
+    ],
+    "richtigeIndex": 0
+  },
+  {
+    "nr": 35,
+    "datei": "exam9",
+    "frage": "Sie haben Ihren neuen Welpen abgeholt. Er ist gerade 9 Wochen alt. Worauf sollten Sie in den nächsten Wochen besonders achten?",
+    "optionen": [
+      "Der Welpe braucht jetzt ausschließlich Ruhe und Liebe.",
+      "Es ist sehr wichtig, dass der Hund in der nächsten Zeit viele Erfahrungen sammelt. Deshalb werde ich viel mit dem Hund unternehmen und auch eine Welpenspielgruppe",
+      "Der Welpe ist noch viel zu klein, um etwas mit ihm zu unternehmen. Er ist noch nicht in der Lage, seine Umwelt richtig wahrzunehmen. Erst mit 4 Monaten sind seine Sinnesorgane",
+      "Der Welpe sollte bis zum Alter von 4 Monaten in einer stressfreien Umgebung bleiben, damit er nicht verunsichert wird."
+    ],
+    "richtigeIndex": 1
+  }
+]

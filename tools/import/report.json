@@ -1,0 +1,33 @@
+{
+  "raw_exam": 525,
+  "raw_changed": 2,
+  "raw_nds": 12,
+  "answer_conflicts": [],
+  "nds_matched": 11,
+  "nds_unmatched": [
+    "Bestehen in Bezug auf das Halten und Führen von Hunden sogenannter „Kampfhundras"
+  ],
+  "changed_matched": 1,
+  "changed_new": 1,
+  "nds_text_tagged": 1,
+  "richtigeIndex_minus1": 0,
+  "classification_applied": 220,
+  "invalid_correct_count": [],
+  "unique_questions": 223,
+  "by_themengebiet": {
+    "SOZIALVERHALTEN_RASSE": 72,
+    "RECHTSVORSCHRIFTEN": 35,
+    "GEFAHRENSITUATIONEN": 30,
+    "HUNDEHALTUNG_TIERSCHUTZ": 43,
+    "ERZIEHUNG_AUSBILDUNG": 43
+  },
+  "by_bundeslandbezug": {
+    "allgemein": 209,
+    "niedersachsen": 14
+  },
+  "by_status": {
+    "geprueft": 221,
+    "geaendert": 2
+  },
+  "low_confidence_classification": 1
+}
