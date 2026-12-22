@@ -5,7 +5,7 @@
 
 ## 1. Zielbild
 
-Eine kleine, fokussierte, **private**, deutschsprachige, **local-first** Web-App zur Vorbereitung auf die **theoretische Sachkundeprüfung (Hundeführerschein) in Niedersachsen** (Bezug Hannover). Sie priorisiert **schnelles, sicheres Bestehen** über akademische Vollständigkeit. Kein Login, kein Server, kein Tracking. Jede Frage zeigt Quelle, Herkunft, Status und Themengebiet transparent an.
+Eine kleine, fokussierte, deutschsprachige, **local-first** Web-App zur Vorbereitung auf die **theoretische Sachkundeprüfung (Hundeführerschein) in Niedersachsen** (Bezug Hannover). Sie priorisiert **schnelles, sicheres Bestehen** über akademische Vollständigkeit. Kein Login, kein Server, kein Tracking. Jede Frage zeigt Quelle, Herkunft, Status und Themengebiet transparent an.
 
 **Prüfungsrahmen** (Anbieter GovConnect / hundehalter-nds.de): 35 Fragen, 5 Themengebiete × 7 Fragen, Single-Choice (genau eine richtige Antwort), 45 Minuten. **Bestehen** bei ≥ 26/35 gesamt (≥ 70 %) **und** ≥ 4/7 je Themengebiet.
 
@@ -67,7 +67,7 @@ Sachkunde nach NHundG (§ 3), Theorie vor Haltung / Praxis im 1. Jahr, anerkannt
 
 ## 9. Datenschutz / Privatheit
 
-Local-first: alle Lerndaten im Browser-Speicher (IndexedDB/localStorage). Kein Server, kein Login, kein Tracking/Analytics → keine personenbezogene Verarbeitung durch Dritte. Export = nutzerausgelöster Download. Repo privat (Urheberrecht). Siehe [ADR-001](../adr/ADR-001-local-first-storage.md).
+Local-first: alle Lerndaten im Browser-Speicher (IndexedDB/localStorage). Kein Server, kein Login, kein Tracking/Analytics → keine personenbezogene Verarbeitung durch Dritte. Export = nutzerausgelöster Download. Siehe [ADR-001](../adr/ADR-001-local-first-storage.md).
 
 ## 10. Qualitätssicherung & Quellenstrategie
 
